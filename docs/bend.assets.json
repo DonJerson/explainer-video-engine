@@ -1,0 +1,8 @@
+{
+  "beam": { "kind": "material", "query": "rough concrete", "id": "rough_concrete" },
+  "bench": { "kind": "material", "query": "metal plate", "id": "metal_plate_02" },
+  "lighting": { "kind": "hdri", "query": "industrial workshop", "id": "industrial_workshop_foundry" },
+  "lamp": { "kind": "model", "query": "hanging industrial lamp", "id": "hanging_industrial_lamp" },
+  "dust": { "kind": "effect", "query": "dust smoke", "id": "smoke_04" },
+  "haze": { "kind": "effect", "query": "dust smoke", "id": "smoke_07" }
+}

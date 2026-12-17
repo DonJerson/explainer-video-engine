@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><link rel="icon" href="data:,">
+<title>Span • Asset library</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10171d;color:#fffbf0;font:15px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header,main{max-width:1380px;margin:auto;padding:24px 5%}
+header{display:flex;align-items:center;gap:14px;border-bottom:1px solid #38424c}
+.logo{font:bold 24px ui-monospace,monospace;letter-spacing:2px}
+.logo i{display:inline-block;width:21px;height:15px;margin-right:8px;border-radius:16px 16px 0 0;border:5px solid #ffa14b;border-bottom:0}
+header span{color:#9bacba}header #try{margin-left:auto}
+h1{font-size:clamp(30px,4vw,48px);letter-spacing:-.04em;margin:6px 0 10px}
+p{color:#b3c4cf;line-height:1.5;margin:4px 0 21px}
+a{color:#bed2de;text-underline-offset:3px}
+button,input,select{font:inherit;background:#19252f;border:1px solid #425364;border-radius:7px;color:inherit;min-height:42px;padding:9px 15px}
+button,select{cursor:pointer}
+button:hover,select:hover,input:focus{border-color:#ffb05f}
+.primary{background:#ff9f4a;border:1px solid #ff9f4a;color:#151b20;font-weight:650}
+.primary:hover{background:#ffb872}
+#slots{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:16px 0 22px}
+#slots button{padding:11px;text-align:left;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+small{display:block;font:11px ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#a0b5c2;margin-bottom:6px}
+#slots .active,.chosen{border-color:#ff9e47;background:#302720}
+.active small,.chosen button{color:#ffaf62}
+.filters{display:flex;gap:12px;margin:8px 0 14px}
+input{width:100%;min-width:0}
+#summary{font:13px ui-monospace,monospace;color:#b5c2cf;margin:19px 0}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(204px,1fr));gap:16px}
+article{overflow:hidden;border-radius:10px;border:1px solid #35424e;background-color:#1a252f}
+img{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:radial-gradient(#384959,#17222b)}
+aside{padding:14px}
+strong{font-size:16px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+aside a{display:block;margin:8px 0 14px;font-size:13px}
+article button{display:block;width:100%;padding:7px;font-size:14px}
+#more{display:block;margin:25px auto}
+#more[hidden]{display:none}
+#help{background:#1a252e;padding:16px;line-height:1.6;border-radius:8px}
+@media(max-width:850px){#slots{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:540px){header span{display:none}header{padding-block:16px;gap:7px}header button{padding:7px;font-size:12px}.logo{font-size:17px}.logo i{width:15px;height:11px;border-width:3px;margin-right:5px}#slots{grid-template-columns:repeat(2,minmax(0,1fr))}#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}aside{padding:10px}strong{font-size:14px}#summary{line-height:1.5}.filters{gap:6px}button,select{font-size:14px}#slots button{font-size:13px}input{font-size:16px}}
+</style></head><body>
+<header><div class="logo"><i></i>SPAN</div><span>Asset library</span><button id="try">Preview 3D</button><button id="save" class="primary">Save recipe ↓</button></header>
+<main><h1>Concrete beam test</h1>
+<p>Pick a part of the scene, then choose a replacement. Save your choices together for the next render.</p>
+<div id="slots"></div>
+<div class="filters"><input type="search" aria-label="Search assets" placeholder="Search concrete, steel, gravel…"><button id="reset">Reset</button></div>
+<div id="help" hidden>Saved <b>bend.assets.json</b>. Import this recipe in the Span project with <code>npm run assets -- import ~/Downloads/bend.assets.json</code>, then run <code>npm run bend</code>. The shared film stays unchanged.</div>
+<div id="summary"></div><div id="grid"></div><button id="more">Show more</button>
+<p>Models, materials and lighting from <a href="https://polyhaven.com/our-api">Poly Haven</a>. Particle images from <a href="https://opengameart.org/content/particle-pack-80-sprites">Kenney</a>. All listed assets are CC0. Check scale and fit before rendering.</p>
+</main>
+<script>
+const {items,defaults}=/*DATA*/
+const $=s=>document.querySelector(s),make=(tag,label)=>{let n=document.createElement(tag);n.textContent=label;return n}
+const labels={beam:'Beam',bench:'Test bed',lighting:'Lighting',lamp:'Hanging prop',dust:'Crack dust',haze:'Impact dust'}
+const kinds={model:'models',material:'materials',effect:'particle images',hdri:'lighting environments'}
+if(location.protocol==='file:')$('#try').hidden=true
+$('#try').onclick=()=>{
+ try{
+  const data=structuredClone(recipe)
+  for(const [slot,e] of Object.entries(data))if(e.kind==='effect'&&e.id!==defaults[slot].id)e.sprite=items.find(a=>a.kind==='effect'&&a.id===e.id).preview
+  sessionStorage.setItem('span-preview-v2',JSON.stringify(data))
+  location.href='Bend.html?preview=1'
+ }catch{alert('Allow session storage for 3D previews.')}
+}
+const cache='span-library-v2'
+let active='beam',recipe=structuredClone(defaults),count=16
+try{
+ const saved=JSON.parse(localStorage.getItem(cache)||'null')
+ if(saved&&Object.keys(defaults).every(k=>items.some(a=>a.id===saved[k]?.id&&a.kind===defaults[k].kind)))recipe=saved
+}catch{}
+function paint(){
+ $('#slots').replaceChildren()
+ for(const k of Object.keys(defaults)){
+   const a=items.find(a=>a.id===recipe[k].id&&a.kind===recipe[k].kind)
+   const b=make('button',a.name)
+   b.prepend(make('small',labels[k]))
+   b.className=k===active?'active':'';b.title=a.name;b.setAttribute('aria-pressed',String(k===active))
+   b.onclick=()=>{active=k;count=16;$('input').value='';paint()}
+   $('#slots').append(b)
+ }
+ const sel=recipe[active],query=$('input').value.trim().toLowerCase().split(/\s+/)
+ $('input').placeholder='Search '+kinds[sel.kind]
+ const rows=items.filter(a=>a.kind===sel.kind&&query.every(q=>(a.id+' '+a.name+' '+a.tags).toLowerCase().includes(q)))
+ rows.sort((a,b)=>Number(b.id===sel.id)-Number(a.id===sel.id)||Number(b.name.toLowerCase().startsWith(query[0]))-Number(a.name.toLowerCase().startsWith(query[0])))
+ $('#summary').textContent=rows.length+' '+(rows.length===1?kinds[sel.kind].replace(/s$/,''):kinds[sel.kind])+'   /   '+labels[active]+(rows.length?'':'  ·  Try fewer words.')
+ $('#grid').replaceChildren()
+ for(const row of rows.slice(0,count)){
+  const card=make('article',''),img=new Image(),panel=make('aside',''),name=make('strong',row.name),link=make('a',row.provider+' ↗')
+  img.loading='lazy';img.alt=row.name;img.src=row.preview
+  link.href=row.source;link.target='_blank';link.rel='noopener noreferrer';name.title=row.name
+  const selected=row.id===sel.id,btn=make('button',selected?'✓ Selected':'Use for '+labels[active].toLowerCase())
+  if(selected)card.className='chosen'
+  btn.onclick=()=>{
+    recipe[active]={kind:row.kind,id:row.id,query:row.name}
+    try{localStorage.setItem(cache,JSON.stringify(recipe))}catch{}
+    $('#help').hidden=true;paint()
+  }
+  panel.append(name,link,btn);card.append(img,panel);$('#grid').append(card)
+ }
+ $('#more').hidden=rows.length<=count
+}
+$('input').oninput=()=>{count=16;paint()}
+$('#more').onclick=()=>{count+=16;paint()}
+$('#reset').onclick=()=>{recipe=structuredClone(defaults);try{localStorage.removeItem(cache)}catch{}$('input').value='';$('#help').hidden=true;count=16;paint()}
+$('#save').onclick=()=>{
+ const a=make('a','')
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(recipe,null,2)],{type:'application/json'}));a.download='bend.assets.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);$('#help').hidden=false
+}
+paint()
+</script></body></html>

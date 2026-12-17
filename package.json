@@ -1,0 +1,29 @@
+{
+  "name": "explainer-video-engine",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "capture": "node tools/capture.mjs",
+    "test": "node --experimental-strip-types --test tools/geometry.test.mjs tools/bending.test.mjs",
+    "standalone": "npm run build && node tools/standalone.mjs",
+    "render": "WIDTH=1080 SAMPLES=5 DIR=work/final npm run capture && sh tools/encode.sh",
+    "clean": "CLEAN=1 WIDTH=1080 SAMPLES=5 DIR=work/clean npm run capture && CLEAN=1 DIR=work/clean sh tools/encode.sh",
+    "assets": "node tools/assets.mjs",
+    "bend": "node tools/assets.mjs verify docs/bend.assets.json && BEND=1 WIDTH=1080 SAMPLES=5 DIR=work/bend npm run capture && BEND=1 DIR=work/bend sh tools/encode.sh",
+    "bend:viewer": "BEND=1 npm run standalone && BEND=1 node tools/viewer.test.mjs",
+    "catalog": "node tools/assets.mjs catalog"
+  },
+  "dependencies": {
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@types/three": "^0.174.0",
+    "fflate": "^0.8.2",
+    "playwright-core": "^1.56.1",
+    "three": "^0.174.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.4.1"
+  }
+}

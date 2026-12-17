@@ -1,0 +1,30 @@
+[
+  {
+    "id": "load",
+    "text": "Push down on a concrete beam.",
+    "start": 0,
+    "duration": 2.3,
+    "visual": "The loading roller descends onto the center of an unreinforced specimen."
+  },
+  {
+    "id": "bend",
+    "text": "The top compresses. The bottom stretches.",
+    "start": 2.3,
+    "duration": 3.1,
+    "visual": "A schematic color field tracks bending. The deflection is enlarged."
+  },
+  {
+    "id": "split",
+    "text": "That's where the crack starts.",
+    "start": 5.4,
+    "duration": 2.3,
+    "visual": "Slow motion. A crack opens from the lower edge and runs upward."
+  },
+  {
+    "id": "fall",
+    "text": "Then the beam breaks in two.",
+    "start": 7.7,
+    "duration": 2.3,
+    "visual": "The halves slide over the supports and land on the bed."
+  }
+]

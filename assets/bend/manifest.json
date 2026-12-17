@@ -1,0 +1,203 @@
+{
+  "beam": {
+    "kind": "material",
+    "id": "rough_concrete",
+    "query": "rough concrete",
+    "name": "Rough Concrete",
+    "provider": "Poly Haven",
+    "source": "https://polyhaven.com/a/rough_concrete",
+    "authors": [
+      "Dimitrios Savva"
+    ],
+    "license": "CC0-1.0",
+    "quality": "1k",
+    "dimensionsMM": [
+      1230.0000190734863,
+      1230.0000190734863
+    ],
+    "files": {
+      "albedo": {
+        "file": "beam-dd7fc03e152eb8c2.jpg",
+        "sha256": "dd7fc03e152eb8c2fd511248aa2e9bf7428a645bd0e0b74ac1d887ad136cb0bc",
+        "bytes": 1042065,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_concrete/rough_concrete_diff_1k.jpg"
+      },
+      "normal": {
+        "file": "beam-54c85854ad5cafb1.jpg",
+        "sha256": "54c85854ad5cafb16840df91a605c857bdf3d07fa79f11921c8327fccf6423ae",
+        "bytes": 1447537,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_concrete/rough_concrete_nor_gl_1k.jpg"
+      },
+      "arm": {
+        "file": "beam-1b733bf12c056d68.jpg",
+        "sha256": "1b733bf12c056d680dbc82d53be03dd281ac88ad5555a4a05b5a33ecb579ae1d",
+        "bytes": 900369,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_concrete/rough_concrete_arm_1k.jpg"
+      }
+    }
+  },
+  "bench": {
+    "kind": "material",
+    "id": "metal_plate_02",
+    "query": "metal plate",
+    "name": "Metal Plate 02",
+    "provider": "Poly Haven",
+    "source": "https://polyhaven.com/a/metal_plate_02",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0-1.0",
+    "quality": "1k",
+    "dimensionsMM": [
+      2000,
+      2000
+    ],
+    "files": {
+      "albedo": {
+        "file": "bench-6e80877d0e9d5973.jpg",
+        "sha256": "6e80877d0e9d5973d96298c6091df7ace906b0a6760afc4f3592e4855f3f1d4c",
+        "bytes": 625917,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate_02/metal_plate_02_diff_1k.jpg"
+      },
+      "normal": {
+        "file": "bench-58736fbb8aa4fc66.jpg",
+        "sha256": "58736fbb8aa4fc6690cf8152b174db65caf22a766375b625fb0087e1bc955bc7",
+        "bytes": 183264,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate_02/metal_plate_02_nor_gl_1k.jpg"
+      },
+      "arm": {
+        "file": "bench-e099a8385d53f4a5.jpg",
+        "sha256": "e099a8385d53f4a515b7e0ce94f85d88657fcac49c23979474f5394b22dd550b",
+        "bytes": 1075839,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate_02/metal_plate_02_arm_1k.jpg"
+      }
+    }
+  },
+  "lighting": {
+    "kind": "hdri",
+    "id": "industrial_workshop_foundry",
+    "query": "industrial workshop",
+    "name": "Industrial Workshop Foundry",
+    "provider": "Poly Haven",
+    "source": "https://polyhaven.com/a/industrial_workshop_foundry",
+    "authors": [
+      "Dimitrios Savva",
+      "Jarod Guest"
+    ],
+    "license": "CC0-1.0",
+    "quality": "1k",
+    "files": {
+      "environment": {
+        "file": "lighting-3ee689931f2b1a66.hdr",
+        "sha256": "3ee689931f2b1a661e1c8d101539cdd82a8546655813c1fdcd26ab6f248aa54f",
+        "bytes": 1701301,
+        "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/industrial_workshop_foundry_1k.hdr"
+      }
+    }
+  },
+  "lamp": {
+    "kind": "model",
+    "id": "hanging_industrial_lamp",
+    "query": "hanging industrial lamp",
+    "name": "Hanging Industrial Lamp",
+    "provider": "Poly Haven",
+    "source": "https://polyhaven.com/a/hanging_industrial_lamp",
+    "authors": [
+      "Kuutti Siitonen"
+    ],
+    "license": "CC0-1.0",
+    "quality": "1k",
+    "dimensionsMM": [
+      549.6065020561218,
+      549.606442451477,
+      1355.3501134738326
+    ],
+    "triangles": 9530,
+    "files": {
+      "model": {
+        "file": "lamp-97e31aac7c350bc4.gltf",
+        "sha256": "97e31aac7c350bc40294e78f39f66d5aa998ac2703be1d09b5dab9ae7027876f",
+        "bytes": 5436,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/hanging_industrial_lamp/hanging_industrial_lamp_1k.gltf"
+      },
+      "hanging_industrial_lamp.bin": {
+        "file": "lamp-12e8293535e816f1.bin",
+        "sha256": "12e8293535e816f1e8bebc94e95da092599909d3c1b9b6cc7384d90307db06ca",
+        "bytes": 344252,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/hanging_industrial_lamp/hanging_industrial_lamp.bin"
+      },
+      "textures/hanging_industrial_lamp_emissive_1k.jpg": {
+        "file": "lamp-ebf7fed3b0c1d610.jpg",
+        "sha256": "ebf7fed3b0c1d6104d91b77195c7eb0e3da6927562ec4a612700b8afd7574099",
+        "bytes": 40173,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_industrial_lamp/hanging_industrial_lamp_emissive_1k.jpg"
+      },
+      "textures/hanging_industrial_lamp_nor_gl_1k.jpg": {
+        "file": "lamp-ef524876a1a4c5b6.jpg",
+        "sha256": "ef524876a1a4c5b6d7fb4c652d21e55474ee85b50b8896537fd60e82b288b5f0",
+        "bytes": 753861,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_industrial_lamp/hanging_industrial_lamp_nor_gl_1k.jpg"
+      },
+      "textures/hanging_industrial_lamp_diff_1k.jpg": {
+        "file": "lamp-22cafeccd4421495.jpg",
+        "sha256": "22cafeccd4421495c860f8c522bb9e45eaa19fda6ec3a2365dcb5b1db66aad96",
+        "bytes": 708934,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_industrial_lamp/hanging_industrial_lamp_diff_1k.jpg"
+      },
+      "textures/hanging_industrial_lamp_arm_1k.jpg": {
+        "file": "lamp-888d78437900b438.jpg",
+        "sha256": "888d78437900b43874af5195694c7b867568c9a96ef528846ad7d001f9e096ae",
+        "bytes": 835394,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_industrial_lamp/hanging_industrial_lamp_arm_1k.jpg"
+      },
+      "textures/hanging_industrial_lamp_glass_nor_gl_1k.jpg": {
+        "file": "lamp-5393af7d78e85689.jpg",
+        "sha256": "5393af7d78e85689cba7c7b198fafddcee540d3125ebd133799d56f19945d8bf",
+        "bytes": 555604,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_industrial_lamp/hanging_industrial_lamp_glass_nor_gl_1k.jpg"
+      }
+    }
+  },
+  "dust": {
+    "kind": "effect",
+    "id": "smoke_04",
+    "query": "dust smoke",
+    "name": "smoke 04",
+    "provider": "Kenney",
+    "source": "https://opengameart.org/content/particle-pack-80-sprites",
+    "authors": [
+      "Kenney"
+    ],
+    "license": "CC0-1.0",
+    "files": {
+      "sprite": {
+        "file": "dust-5a529ca033f2ea99.png",
+        "sha256": "5a529ca033f2ea99f49cead4cb6618acf534d19d4472ca34e879776bd18c9cd3",
+        "bytes": 77863,
+        "url": "https://opengameart.org/sites/default/files/kenney_particlePack.zip",
+        "member": "PNG/smoke_04.png"
+      }
+    }
+  },
+  "haze": {
+    "kind": "effect",
+    "id": "smoke_07",
+    "query": "dust smoke",
+    "name": "smoke 07",
+    "provider": "Kenney",
+    "source": "https://opengameart.org/content/particle-pack-80-sprites",
+    "authors": [
+      "Kenney"
+    ],
+    "license": "CC0-1.0",
+    "files": {
+      "sprite": {
+        "file": "haze-86016557bd1de779.png",
+        "sha256": "86016557bd1de779f1b31871fbcdb82630b913956ad8ac10fbe053a9a5ca5872",
+        "bytes": 64564,
+        "url": "https://opengameart.org/sites/default/files/kenney_particlePack.zip",
+        "member": "PNG/smoke_07.png"
+      }
+    }
+  }
+}

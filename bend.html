@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>Span • Concrete in bending</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #0d151b;
+        color: #fffcf3;
+        display: grid;
+        place-content: center;
+        min-height: 100svh;
+        font:
+          14px 'IBM Plex Mono',
+          monospace;
+      }
+      canvas {
+        display: block;
+        width: min(100vw, calc((100svh - 138px) * 9 / 16));
+        height: auto;
+      }
+      footer {
+        display: flex;
+        gap: 14px;
+        align-items: center;
+        padding: 14px 10px;
+      }
+      input {
+        accent-color: #ff8932;
+        flex: 1;
+        min-width: 20px;
+        width: 20px;
+      }
+      button {
+        background: transparent;
+        color: inherit;
+        border: 1px solid #586878;
+        border-radius: 4px;
+        padding: 7px 11px;
+        font: inherit;
+        cursor: pointer;
+      }
+      button:hover {
+        color: #ff8932;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div style="text-align: center; max-width: min(96vw, 400px); margin: auto; font-size: 12px">
+        <a id="back" style="color: #ffa452; text-underline-offset: 3px" href="Library.html" hidden
+          >← Asset library</a
+        >
+        <div id="notice" style="padding: 7px 0"></div>
+      </div>
+      <canvas></canvas>
+      <footer>
+        <button id="play">Play</button
+        ><input type="range" aria-label="Frame" min="0" max="299" value="0" /><span id="time">0.00 s</span
+        ><button id="labels">Labels</button>
+      </footer>
+    </main>
+    <script type="module" src="/src/bend.ts"></script>
+  </body>
+</html>

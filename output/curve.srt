@@ -1,0 +1,15 @@
+1
+00:00:00,120 --> 00:00:01,405
+Both wheels turn together.
+
+2
+00:00:02,320 --> 00:00:04,178
+But the outside wheel travels farther.
+
+3
+00:00:04,920 --> 00:00:06,318
+Watch the tapered tread shift.
+
+4
+00:00:07,120 --> 00:00:08,944
+Now it rolls on a larger radius.

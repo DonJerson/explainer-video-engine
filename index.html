@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>Span • Railway geometry</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #0d151b;
+        color: #fffcf3;
+        display: grid;
+        place-content: center;
+        min-height: 100svh;
+        font:
+          14px 'IBM Plex Mono',
+          monospace;
+      }
+      canvas {
+        display: block;
+        width: min(100vw, calc((100svh - 76px) * 9 / 16));
+        height: auto;
+      }
+      footer {
+        display: flex;
+        gap: 14px;
+        align-items: center;
+        padding: 14px 10px;
+      }
+      input {
+        accent-color: #ff8932;
+        flex: 1;
+        min-width: 20px;
+        width: 20px;
+      }
+      button {
+        background: transparent;
+        color: inherit;
+        border: 1px solid #586878;
+        border-radius: 4px;
+        padding: 7px 11px;
+        font: inherit;
+        cursor: pointer;
+      }
+      button:hover {
+        color: #ff8932;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <canvas></canvas>
+      <footer>
+        <button id="play">Play</button
+        ><input type="range" aria-label="Frame" min="0" max="299" value="0" /><span id="time">0.00 s</span
+        ><button id="labels">Text on</button>
+      </footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

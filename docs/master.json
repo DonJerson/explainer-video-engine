@@ -1,0 +1,39 @@
+[
+  {
+    "id": "axle",
+    "start": 0,
+    "duration": 2.2,
+    "text": "Both wheels turn together.",
+    "visual": "Track a single axle from a low front quarter view.",
+    "mechanics": "One rigid shaft drives both wheels in lockstep. Paint marks show rotation.",
+    "edit": "One axle, same speed. Start on the beat."
+  },
+  {
+    "id": "arc",
+    "start": 2.2,
+    "duration": 2.6,
+    "text": "But the outside wheel travels farther.",
+    "visual": "Rise above the curve. Trace the two rail paths behind the wheels.",
+    "mechanics": "Equal swept angle, different arc lengths. Orange is always outside.",
+    "edit": "Show the path difference over the same interval."
+  },
+  {
+    "id": "shift",
+    "start": 4.8,
+    "duration": 2.2,
+    "text": "Watch the tapered tread shift.",
+    "visual": "Look directly at the outer rail. Slow down and hold the rail centered.",
+    "mechanics": "Isolate the outward shift in an exaggerated schematic replay. Track the contact on the tread.",
+    "edit": "Mark the wheel and the point of contact.",
+    "review_at": [0, 1.1, 2.1]
+  },
+  {
+    "id": "radius",
+    "start": 7,
+    "duration": 3,
+    "text": "Now it rolls on a larger radius.",
+    "visual": "Show the larger rolling circle and reveal the viaduct.",
+    "mechanics": "The wheel rides on the wider part of the same tread. Pull out to the full train.",
+    "edit": "Carry orange from radius into the final view."
+  }
+]

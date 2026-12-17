@@ -1,0 +1,15 @@
+1
+00:00:00,120 --> 00:00:01,669
+Push down on a concrete beam.
+
+2
+00:00:02,420 --> 00:00:04,676
+The top compresses. The bottom stretches.
+
+3
+00:00:05,520 --> 00:00:06,822
+That's where the crack starts.
+
+4
+00:00:07,820 --> 00:00:09,172
+Then the beam breaks in two.

@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-bend/
+work/
+output/*
+!output/*.srt
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+.venv/

@@ -1,0 +1,9 @@
+{
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)",
+  "last": 299,
+  "width": 1080,
+  "samples": 5,
+  "frames": 300,
+  "medianMS": 67.38491699999986,
+  "totalSeconds": 20.508490708
+}
