@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>Turn • How a train takes a curve</title>
+    <style>
+      * { box-sizing: border-box }
+      body {
+        margin: 0;
+        background: #07161b;
+        color: #fff9ed;
+        display: grid;
+        place-content: center;
+        min-height: 100svh;
+        font: 14px system-ui, sans-serif;
+      }
+      main { width: min(100vw, calc((100svh - 70px) * 9 / 16)) }
+      canvas { display: block; width: 100%; height: auto }
+      footer { display: flex; align-items: center; gap: 10px; padding: 12px 6px }
+      input { flex: 1; min-width: 16px; width: 16px; accent-color: #ffbe31; cursor: pointer }
+      button {
+        background: #123741;
+        color: inherit;
+        border: 1px solid #31505a;
+        border-radius: 8px;
+        padding: 8px 12px;
+        cursor: pointer;
+        font: inherit;
+        font-weight: 600;
+        white-space: nowrap;
+      }
+      #play { background: #ffc031; color: #142128; min-width: 70px }
+      #labels { min-width: 80px }
+      #time { font-variant-numeric: tabular-nums; text-align: center; min-width: 53px }
+      button:hover { filter: brightness(1.18) }
+    </style>
+  </head>
+  <body>
+    <main>
+      <canvas aria-label="How a train takes a curve, a narrated 3D animation"></canvas>
+      <footer>
+        <button id="play">Play</button>
+        <input type="range" aria-label="Frame" min="0" value="0" />
+        <span id="time">0.00 s</span>
+        <button id="labels">Text on</button>
+      </footer>
+    </main>
+    <script type="module" src="/src/turn.ts"></script>
+  </body>
+</html>

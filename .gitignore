@@ -1,6 +1,7 @@
 node_modules/
 dist/
 dist-bend/
+dist-turn/
 work/
 output/*
 !output/*.srt

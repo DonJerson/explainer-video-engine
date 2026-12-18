@@ -114,6 +114,7 @@ export function express(scene: T.Scene) {
     finish.roughness *= 1.24
   }
   const white = new T.MeshBasicMaterial({ color: 0xfff4c5, toneMapped: false })
+  white.color.multiplyScalar(3.2)
   const number = lettering('26', '#fff3ce'),
     name = lettering('A L P I N E', '#103744')
 

@@ -404,7 +404,7 @@ function telegraph(scene: T.Scene) {
 }
 
 export function alpine(scene: T.Scene) {
-  scene.fog = new T.FogExp2(0xb3d3e3, 0.012)
+  scene.fog = new T.FogExp2(0xb3d3e3, 0.0085)
   sky(scene)
   mountains(scene)
   const shadows = forest(scene)

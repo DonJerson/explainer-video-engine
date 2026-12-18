@@ -2,6 +2,16 @@
 
 Span is a Three.js and TypeScript toolkit for making vertical engineering explainers. Each shot runs on a fixed timeline, so you can scrub through a mechanism, attach labels to moving parts and render individual frames again after an edit.
 
+## Turn · How a train takes a curve
+
+![Four frames from Turn showing the locomotive, the curved track, a rolling cup and the wheel contact circle](docs/turn.jpg)
+
+**Turn** follows an Alpine freight train from the mountains down to the steel touching the rails. Roll a paper cup across a drafting table to see why the two ends travel different distances. Then watch a wheelset make one revolution. Orange marks the longer path and cyan marks the shorter one.
+
+This 31-second episode combines 13 camera shots, a narrated stereo score, word highlighting and measurements projected onto the moving parts. The rolling radii and the colored paths come from the same geometry. The [episode guide](docs/turn.md) covers editing and rendering.
+
+## Earlier examples
+
 | [Concrete beam](docs/assets.md) | [Railway geometry](docs/script.md) |
 | --- | --- |
 | ![A press bends and fractures a plain concrete beam](docs/beam.jpg) | ![Tapered wheels follow a curve across a stone viaduct](docs/rail.jpg) |
@@ -19,7 +29,7 @@ npm test
 npm run dev
 ```
 
-Open the URL printed by Vite for the railway, or append `/bend.html` for the beam. Press **Play**, drag the timeline or use the arrow keys on the focused slider. Toggle the labels to review the animation on its own.
+Append `/turn.html` to the Vite server address for Turn. The root page plays the original viaduct film and `/bend.html` plays the beam test. Press **Play**, drag the timeline or use the arrow keys on the focused slider. Toggle the text to review the animation on its own.
 
 ## Build and render
 
@@ -27,6 +37,8 @@ Run the scripts in a POSIX shell. For automated browser capture, set `BROWSER` t
 
 | Command | Result |
 | --- | --- |
+| `npm run turn:viewer` | Build and test the self-contained viewer in `output/Turn.html` |
+| `npm run turn` | Render the narrated film to `output/Turn.mp4` |
 | `npm run bend:viewer` | Build and test the offline beam viewer in `output/Bend.html` |
 | `npm run bend` | Verify the asset bundle and render `output/Bend.mp4` |
 | `npm run standalone` | Build the offline railway viewer in `output/Span.html` |
@@ -40,11 +52,11 @@ The videos render at 1080 × 1920 and 30 fps. Subtitle files are included in `ou
 
 The [asset guide](docs/assets.md) covers search, live previews, importing a recipe and adding effects to a scene. The beam uses CC0 assets from [Poly Haven](https://polyhaven.com/our-api) and [Kenney](https://opengameart.org/content/particle-pack-80-sprites). The [asset manifest](assets/bend/manifest.json) records authors, source links and checksums. The railway uses procedural geometry and textures.
 
-## Optional narration changes
+## Original viaduct narration
 
 The supplied WAV files include synthetic narration with Kokoro am_puck, original synthesized train foley and a tonal score. Rebuilding the film uses those files directly. To change the script, edit docs/master.json. Run tools/speech.py using Python with kokoro-onnx and NumPy, then tools/sound.py with NumPy and SciPy. Set `KOKORO_DIR` to a directory (default `work/kokoro`) containing kokoro-v1.0.int8.onnx and voices-v1.0.bin. Those external model weights are excluded. The sound mix, captions and camera cuts are timed to this 10-second episode. Adjust them together when changing the duration.
 
-## Edit a railway shot
+## Edit a viaduct shot
 
 The four narration blocks occupy frames 0–65, 66–143, 144–209 and 210–299. At frame 255 the radius close-up cuts to the full train. The same rig is evaluated from absolute time for every requested frame. This example revises just the overhead camera after a full render.
 
@@ -62,6 +74,11 @@ Set RESUME=1 only to continue an interrupted capture with unchanged inputs. Set 
 | src/kit.ts | Perspective camera, lighting, shadows, procedural materials and batched repeated parts |
 | src/player.ts | Frame clock, scrubber, motion blur, camera cut boundaries, audio and numbered frame capture |
 | src/overlay.ts | Project a 3D landmark into screen space and attach markers, labels and lines |
+| src/director.ts and src/captions.ts | Resolve cuts and words from the edit timeline, then draw captions after motion blur |
+| src/lens.ts and src/traces.ts | Depth-based focus, contact shading and projected path animation |
+| src/turn.ts and src/turn-marks.ts | Turn camera moves and diagrams |
+| src/alpine.ts, src/track.ts and src/express.ts | Procedural terrain, rail construction and freight train |
+| src/cup.ts, src/rolling.ts and src/travel.ts | Paper cup, rolling motion and measured travel |
 | src/main.ts | Railway rig, cameras, cut times and graphic direction |
 | src/bend.ts and src/bending.ts | Beam test rig, contact and fracture sequence |
 | src/effects.ts | Timed dust and debris emitters |

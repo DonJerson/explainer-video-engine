@@ -7,8 +7,10 @@ export function timeline<Name extends string>(spec: {
   const { fps, frames, shots } = spec
   const names = Object.keys(shots) as Name[]
   const cuts = names.map((key) => shots[key])
-  if (!(fps > 0 && Number.isInteger(frames) && cuts[0] === 0) ||
-      cuts.some((f, i) => !Number.isInteger(f) || f >= frames || (i && f <= cuts[i-1])))
+  if (
+    !(fps > 0 && Number.isInteger(frames) && cuts[0] === 0) ||
+    cuts.some((f, i) => !Number.isInteger(f) || f >= frames || (i && f <= cuts[i - 1]))
+  )
     throw Error('Shots must start at frame zero and increase within the film')
   const at = (seconds: number) => {
     const frame = seconds * fps
@@ -16,7 +18,7 @@ export function timeline<Name extends string>(spec: {
     const next = cuts.findIndex((f) => f > frame + 1e-7)
     const i = (next < 0 ? names.length : next) - 1
     const age = Math.max(0, frame - cuts[i])
-    return { name: names[i], age: age / fps, u: age / ((cuts[i+1] ?? frames) - cuts[i]) }
+    return { name: names[i], age: age / fps, u: age / ((cuts[i + 1] ?? frames) - cuts[i]) }
   }
   return { at, duration: frames / fps, fps, cuts: cuts.map((f) => f / fps) }
 }

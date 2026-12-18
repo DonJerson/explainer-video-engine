@@ -3,7 +3,11 @@ set -eu
 mkdir -p output
 target=output/curve.mp4
 set -- -i public/mix.wav -c:a aac -b:a 224k
-if [ -n "${BEND:-}" ]; then
+if [ -n "${TURN:-}" ]; then
+  DIR=${DIR:-work/turn}
+  target=output/Turn.mp4
+  set -- -i public/turn.wav -c:a aac -b:a 224k
+elif [ -n "${BEND:-}" ]; then
   target=output/Bend.mp4
   set -- -i public/bend/mix.wav -c:a aac -b:a 224k
 elif [ -n "${CLEAN:-}" ]; then
