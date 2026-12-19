@@ -1,5 +1,9 @@
 # Explainer Video Engine
 
+For Blender construction videos, start with the [project index](projects/README.md), [Backyard Pool production guide](projects/backyard%20pool/README.md) or [shared engine](blender/engine/README.md).
+
+## Three.js explainers
+
 Span is a Three.js and TypeScript toolkit for making vertical engineering explainers. Each shot runs on a fixed timeline, so you can scrub through a mechanism, attach labels to moving parts and render individual frames again after an edit.
 
 ## Turn · How a train takes a curve

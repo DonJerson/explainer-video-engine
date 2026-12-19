@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concrete Boat Style Guide</title>
+<meta name="description" content="Lookbook for the Concrete Boat pool explainer: stylized 3D engineering animation in Blender and Cycles. Looks, palette, lighting, materials, camera, graphics, assets and the shot workflow.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap grid">
+    <div>
+      <p class="eyebrow">Concrete Boat &middot; Lookbook &middot; Blender 5.3 + Cycles &middot; 1080 &times; 1920 &middot; 30 fps</p>
+      <h1>Concrete Boat<span class="one-line">Stylized 3D engineering animation.</span></h1>
+      <p class="lede">How a backyard swimming pool is engineered, told in 88.5 seconds of vertical video. Believable hardware sits in a simplified, toy-like yard; a clean cutaway through the ground shows the soil, structure and plumbing; bold arrows show forces and flow. This page is the reference for every new shot. Match the pilot frames, not the old web version.</p>
+      <ul class="meta-row">
+        <li>Look A &ldquo;reference&rdquo; for explanation shots</li>
+        <li>Look C &ldquo;cinema&rdquo; for the final reveal</li>
+        <li>Portrait 9:16</li>
+        <li>Captions in Montserrat 900</li>
+      </ul>
+    </div>
+    <figure class="pair">
+      <img src="frames/pool-reference.webp" width="720" height="1280" alt="Daylight cutaway of the finished pool in its yard, look A">
+      <img src="frames/hero.webp" width="900" height="1600" alt="The goggled duck floating at night under festoon lights">
+    </figure>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Contents">
+  <div class="wrap">
+    <ol>
+      <li><a href="#style">The style</a></li>
+      <li><a href="#looks">Looks A / B / C</a></li>
+      <li><a href="#palette">Palette</a></li>
+      <li><a href="#lighting">Lighting</a></li>
+      <li><a href="#materials">Materials</a></li>
+      <li><a href="#camera">Camera &amp; framing</a></li>
+      <li><a href="#graphics">Arrows &amp; captions</a></li>
+      <li><a href="#assets">Asset library</a></li>
+      <li><a href="#policy">Asset policy</a></li>
+      <li><a href="#workflow">Workflow</a></li>
+    </ol>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- 1 ─────────────────────────────────────────────────────────── -->
+<section id="style">
+  <div class="section-head">
+    <span class="num">01</span>
+    <h2>The style in one line: stylized 3D engineering animation</h2>
+    <p class="kicker">The reference is the Builtthisway explainer Shorts: real-looking hardware, a simplified world, and a section cut that lets the audience see inside.</p>
+  </div>
+  <div class="cols">
+    <div class="prose">
+      <p>Each frame has to work as an engineering diagram that also reads as a small, believable world. In practice that comes down to four rules:</p>
+      <ol class="tight">
+        <li><strong>Believable hardware.</strong> Pipes, valves, pumps, steel, concrete and tools have real dimensions, bevelled edges, PBR metals and plastics, threads, unions and springs. If something explains a mechanism, it is built to work.</li>
+        <li><strong>Toy-like environment.</strong> The yard is simplified and sculpted: faceted firs built from tiered whorls, clusters of round shrubs, a cedar fence, lobed cumulus clouds and soft haze ridges. It frames the subject and never competes with it.</li>
+        <li><strong>The cutaway.</strong> A clean vertical section through the ground at <code>y = FRONT = -1.6 m</code> shows the soil layers, gravel bed, shell, plaster and plumbing. A large softbox lights the cut face so it reads like a textbook plate.</li>
+        <li><strong>Graphics that carry the physics.</strong> Chunky, emissive 3D arrows grow in with easing for pressure, load and tension. Captions in Montserrat 900 sit in a fixed band. Camera moves are eased and always have a purpose.</li>
+      </ol>
+    </div>
+    <div class="prose">
+      <div class="rule-box hard">
+        <span class="tag">Hard rule from the user</span>
+        <p><strong>Construction must look like a real job site in fast-forward.</strong> The rejected version slid finished concrete and plaster meshes through geometry that was already built. That is forbidden.</p>
+        <ul class="tight">
+          <li>Material <em>accumulates in place</em>. Excavation goes scoop by scoop as the spoil pile grows. Rebar goes in bar by bar. Shotcrete builds up bottom-up, only where the nozzle cone has passed, then cures from wet dark grey to light grey. Plaster spreads as a front behind the trowel. Tile and coping are set piece by piece. Water fills from the floor up.</li>
+          <li>Only tools, loose debris, spray particles and water move. Solids grow from the surface they are applied to: shape-key thickness, masked reveals or patches. They never translate into place.</li>
+          <li>Stacking order: soil &lt; gravel &lt; rebar &lt; shotcrete &lt; plaster &lt; tile/coping, each with a small offset. No z-fighting and no interpenetration.</li>
+          <li>Time-lapse feel: stepped bursts of progress, a quick sun and shadow sweep, racing clouds and a slight camera drift.</li>
+          <li>Self-check: render an in-between strip every 4&ndash;6 frames across each application window (270 px wide, 8 samples) and look for sliding, popping, interpenetration and wrong layer order.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="strip four">
+    <figure><img src="frames/shot-floor.webp" width="540" height="960" alt="Section through the pool floor and gravel bed"><figcaption><b>Section plate.</b> Shell, rebar, gravel and pipes in one readable cut.</figcaption></figure>
+    <figure><img src="frames/action-flow.webp" width="720" height="1280" alt="Relief valve cutaway with water flowing out"><figcaption><b>Mechanism.</b> A working valve with a real spring, cut open.</figcaption></figure>
+    <figure><img src="frames/duck-reference.webp" width="720" height="1280" alt="Goggled rubber duck in pool water"><figcaption><b>Character.</b> The goggled duck is the audience&rsquo;s stand-in.</figcaption></figure>
+    <figure><img src="frames/sunset.webp" width="900" height="1600" alt="Golden-hour wide of the finished pool"><figcaption><b>World.</b> A toy-like yard, with sculpted trees and a cedar fence.</figcaption></figure>
+  </div>
+</section>
+
+<!-- 2 ─────────────────────────────────────────────────────────── -->
+<section id="looks">
+  <div class="section-head">
+    <span class="num">02</span>
+    <h2>Look comparison: A reference, B soft, C cinema</h2>
+    <p class="kicker">All three looks use the same scene and cameras (<code>blender/bin/looks.sh</code>: wide shot at frame 132 and float shot at frame 80, both day). Only material strength, sky, sun and the view transform change.</p>
+  </div>
+  <div class="look-grid">
+    <div class="look chosen">
+      <h3><span class="letter">A</span> Reference <span class="badge">Explanation shots</span></h3>
+      <div class="imgs">
+        <img src="frames/pool-reference.webp" width="720" height="1280" alt="Pool wide, look A reference">
+        <img src="frames/duck-reference.webp" width="720" height="1280" alt="Duck close-up, look A reference">
+      </div>
+      <ul>
+        <li>View transform <strong>Khronos PBR Neutral</strong>, exposure &minus;0.48, no look.</li>
+        <li>Texture strength 1.0 (<code>tex_strength</code>).</li>
+        <li>Saturated blue sky ramp, crisp sun (4.2, 2.5&deg; angle).</li>
+        <li>Neutral colors keep the materials honest and the diagram readable.</li>
+      </ul>
+    </div>
+    <div class="look">
+      <h3><span class="letter">B</span> Soft <span class="badge ghost">Not used</span></h3>
+      <div class="imgs">
+        <img src="frames/pool-soft.webp" width="720" height="1280" alt="Pool wide, look B soft">
+        <img src="frames/duck-soft.webp" width="720" height="1280" alt="Duck close-up, look B soft">
+      </div>
+      <ul>
+        <li>AgX, Medium High Contrast.</li>
+        <li>Texture strength 0.16, bevels &times;1.53, 7 fir tiers instead of 12, smooth shrubs.</li>
+        <li>Pastel sky, soft sun (2.8, 19&deg; angle), stronger fill.</li>
+        <li>Reads as a clay toy. Too vague for engineering.</li>
+      </ul>
+    </div>
+    <div class="look final">
+      <h3><span class="letter">C</span> Cinema <span class="badge warm">Final reveal</span></h3>
+      <div class="imgs">
+        <img src="frames/pool-cinema.webp" width="720" height="1280" alt="Pool wide, look C cinema">
+        <img src="frames/duck-cinema.webp" width="720" height="1280" alt="Duck close-up, look C cinema">
+      </div>
+      <ul>
+        <li>AgX, High Contrast.</li>
+        <li>Texture strength 1.8.</li>
+        <li>Warm horizon sky (<code>FFD4A3</code> to <code>215995</code>) with a low, hard sun (5.4, 1.4&deg;, <code>FFCC8D</code>).</li>
+        <li>Moody and filmic. Reserved for the ending.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="rule-box decision">
+    <span class="tag">The user&rsquo;s decision</span>
+    <p><strong>Use A (reference) for every explanation shot, E01&ndash;E11 and the valve insert. Use C (cinema) only for the final reveal.</strong> In a shot module this means <code>LOOK = 'reference'</code>. Note that <code>engine.render.configure()</code> switches to AgX for <code>TIME</code> night and golden regardless of look. That is intended: those times need AgX&rsquo;s highlight roll-off for lamps and sunset.</p>
+  </div>
+</section>
+
+<!-- 3 ─────────────────────────────────────────────────────────── -->
+<section id="palette">
+  <div class="section-head">
+    <span class="num">03</span>
+    <h2>Palette</h2>
+    <p class="kicker">Every value below is an sRGB hex from the shared modules. <code>studio.rgb()</code> converts them to linear, so pass the hex string straight to <code>st.mat(name, hex, rough, metal)</code>. Re-use these values rather than inventing near-duplicates.</p>
+  </div>
+
+  <div class="palette">
+    <h3>Sky &amp; yard (day) &middot; <code>landscape.py</code></h3>
+    <div class="swatches">
+      <div class="sw"><i style="background:#9DC8DE"></i><div><b>Sky horizon</b><span>#9DC8DE</span></div></div>
+      <div class="sw"><i style="background:#459CDD"></i><div><b>Sky low</b><span>#459CDD</span></div></div>
+      <div class="sw"><i style="background:#167CC8"></i><div><b>Sky mid</b><span>#167CC8</span></div></div>
+      <div class="sw"><i style="background:#1066B4"></i><div><b>Sky zenith</b><span>#1066B4</span></div></div>
+      <div class="sw"><i style="background:#FAFBFF"></i><div><b>Cloud chalk</b><span>#FAFBFF</span></div></div>
+      <div class="sw"><i style="background:#98B1BF"></i><div><b>Haze ridge far</b><span>#98B1BF</span></div></div>
+      <div class="sw"><i style="background:#77AA8C"></i><div><b>Haze ridge mid</b><span>#77AA8C</span></div></div>
+      <div class="sw"><i style="background:#65994D"></i><div><b>Haze ridge near</b><span>#65994D</span></div></div>
+      <div class="sw"><i style="background:#60AD2F"></i><div><b>Cut grass</b><span>#60AD2F</span></div></div>
+      <div class="sw"><i style="background:#89BA32"></i><div><b>Blade</b><span>#89BA32</span></div></div>
+      <div class="sw"><i style="background:#A0C441"></i><div><b>Blade</b><span>#A0C441</span></div></div>
+      <div class="sw"><i style="background:#50862C"></i><div><b>Blade</b><span>#50862C</span></div></div>
+      <div class="sw"><i style="background:#184B37"></i><div><b>Needles</b><span>#184B37</span></div></div>
+      <div class="sw"><i style="background:#237341"></i><div><b>Needles</b><span>#237341</span></div></div>
+      <div class="sw"><i style="background:#468C45"></i><div><b>Needles</b><span>#468C45</span></div></div>
+      <div class="sw"><i style="background:#589748"></i><div><b>Needles</b><span>#589748</span></div></div>
+      <div class="sw"><i style="background:#684638"></i><div><b>Spruce bark</b><span>#684638</span></div></div>
+      <div class="sw"><i style="background:#4E8E39"></i><div><b>Shrub</b><span>#4E8E39</span></div></div>
+      <div class="sw"><i style="background:#73AF40"></i><div><b>Shrub</b><span>#73AF40</span></div></div>
+      <div class="sw"><i style="background:#97B330"></i><div><b>Shrub</b><span>#97B330</span></div></div>
+      <div class="sw"><i style="background:#A8825C"></i><div><b>Cedar</b><span>#A8825C</span></div></div>
+      <div class="sw"><i style="background:#996E51"></i><div><b>Cedar</b><span>#996E51</span></div></div>
+      <div class="sw"><i style="background:#9E7451"></i><div><b>Cedar</b><span>#9E7451</span></div></div>
+    </div>
+  </div>
+
+  <div class="palette">
+    <h3>Ground section &middot; <code>basin.py</code></h3>
+    <p class="note">From the surface down: garden soil, weathered loam, clay, deep earth, then the drainage bed under the shell.</p>
+    <div class="swatches">
+      <div class="sw"><i style="background:#5C412C"></i><div><b>Garden soil</b><span>#5C412C</span></div></div>
+      <div class="sw"><i style="background:#865537"></i><div><b>Weathered loam</b><span>#865537</span></div></div>
+      <div class="sw"><i style="background:#9F663D"></i><div><b>Clay</b><span>#9F663D</span></div></div>
+      <div class="sw"><i style="background:#664533"></i><div><b>Deep earth</b><span>#664533</span></div></div>
+      <div class="sw"><i style="background:#757471"></i><div><b>Drainage bed</b><span>#757471</span></div></div>
+      <div class="sw"><i style="background:#906444"></i><div><b>Flint pebble</b><span>#906444</span></div></div>
+      <div class="sw"><i style="background:#BE8C61"></i><div><b>Flint pebble</b><span>#BE8C61</span></div></div>
+      <div class="sw"><i style="background:#E7DECB"></i><div><b>Granite (bright)</b><span>#E7DECB</span></div></div>
+      <div class="sw"><i style="background:#90949C"></i><div><b>Granite</b><span>#90949C</span></div></div>
+      <div class="sw"><i style="background:#858FA3"></i><div><b>Granite</b><span>#858FA3</span></div></div>
+    </div>
+  </div>
+
+  <div class="palette">
+    <h3>Structure &amp; finish &middot; <code>basin.py</code>, <code>valve_shot.py</code></h3>
+    <div class="swatches">
+      <div class="sw"><i style="background:#949593"></i><div><b>Gunite (cured)</b><span>#949593</span></div></div>
+      <div class="sw"><i style="background:#69797E"></i><div><b>Shotcrete section</b><span>#69797E</span></div></div>
+      <div class="sw"><i style="background:#434B4C"></i><div><b>Steel cut ends</b><span>#434B4C &middot; metal 0.8</span></div></div>
+      <div class="sw"><i style="background:#E4F1EC"></i><div><b>Plaster section</b><span>#E4F1EC</span></div></div>
+      <div class="sw"><i style="background:#CCD9D9"></i><div><b>Dry quartz</b><span>#CCD9D9 &middot; storm</span></div></div>
+      <div class="sw"><i style="background:#60BED4"></i><div><b>Submerged quartz</b><span>#60BED4</span></div></div>
+      <div class="sw"><i style="background:#1668C4"></i><div><b>Glazed tile</b><span>#1668C4</span></div></div>
+      <div class="sw"><i style="background:#1162B6"></i><div><b>Glazed tile</b><span>#1162B6</span></div></div>
+      <div class="sw"><i style="background:#1E74C3"></i><div><b>Glazed tile</b><span>#1E74C3</span></div></div>
+      <div class="sw"><i style="background:#FDFBF3"></i><div><b>Waterline white</b><span>#FDFBF3</span></div></div>
+      <div class="sw"><i style="background:#EEDFC8"></i><div><b>Limestone coping</b><span>#EEDFC8</span></div></div>
+      <div class="sw"><i style="background:#D8CAB4"></i><div><b>Limestone coping</b><span>#D8CAB4</span></div></div>
+      <div class="sw"><i style="background:#9E947F"></i><div><b>Warm joints</b><span>#9E947F</span></div></div>
+      <div class="sw"><i style="background:#CDB99C"></i><div><b>Flagstone</b><span>#CDB99C</span></div></div>
+      <div class="sw"><i style="background:#C5AE92"></i><div><b>Flagstone</b><span>#C5AE92</span></div></div>
+    </div>
+  </div>
+
+  <div class="palette">
+    <h3>Water &middot; <code>water.py</code></h3>
+    <p class="note">The surface uses a noise ramp with Fresnel-weighted transparency. The front section sheet uses a depth ramp from bright cyan at the top to deep navy at the floor. Caustics on the plaster come from a warped Voronoi edge pattern.</p>
+    <div class="swatches">
+      <div class="sw"><i style="background:#028EBD"></i><div><b>Water base</b><span>#028EBD</span></div></div>
+      <div class="sw"><i style="background:#00689B"></i><div><b>Surface low</b><span>#00689B</span></div></div>
+      <div class="sw"><i style="background:#008EC6"></i><div><b>Surface mid</b><span>#008EC6</span></div></div>
+      <div class="sw"><i style="background:#29D8E7"></i><div><b>Surface crest</b><span>#29D8E7</span></div></div>
+      <div class="sw"><i style="background:#20E3F2"></i><div><b>Section top</b><span>#20E3F2</span></div></div>
+      <div class="sw"><i style="background:#00A9E2"></i><div><b>Section upper</b><span>#00A9E2</span></div></div>
+      <div class="sw"><i style="background:#0059A3"></i><div><b>Section deep</b><span>#0059A3</span></div></div>
+      <div class="sw"><i style="background:#042759"></i><div><b>Section floor</b><span>#042759</span></div></div>
+      <div class="sw"><i style="background:#A6F6FC"></i><div><b>Caustic line</b><span>#A6F6FC</span></div></div>
+      <div class="sw"><i style="background:#5CDFFF"></i><div><b>Caustic glow</b><span>#5CDFFF</span></div></div>
+      <div class="sw"><i style="background:#BAF7FF"></i><div><b>Wake glint</b><span>#BAF7FF</span></div></div>
+    </div>
+  </div>
+
+  <div class="palette">
+    <h3>Hardware &middot; <code>basin.py</code>, <code>plumbing.py</code>, <code>engine/construction.py</code></h3>
+    <div class="swatches">
+      <div class="sw"><i style="background:#E9EBDE"></i><div><b>PVC ivory</b><span>#E9EBDE</span></div></div>
+      <div class="sw"><i style="background:#D6D8CB"></i><div><b>Rigid PVC</b><span>#D6D8CB</span></div></div>
+      <div class="sw"><i style="background:#CCD9E1"></i><div><b>Brushed 316</b><span>#CCD9E1 &middot; metal 0.92</span></div></div>
+      <div class="sw"><i style="background:#26323C"></i><div><b>Seals</b><span>#26323C</span></div></div>
+      <div class="sw"><i style="background:#2CB65E"></i><div><b>Hose green</b><span>#2CB65E</span></div></div>
+      <div class="sw"><i style="background:#D9A74A"></i><div><b>Turned brass</b><span>#D9A74A &middot; metal 0.9</span></div></div>
+      <div class="sw"><i style="background:#F26419"></i><div><b>Tool enamel</b><span>#F26419</span></div></div>
+      <div class="sw"><i style="background:#1262B0"></i><div><b>Water inlet line</b><span>#1262B0</span></div></div>
+      <div class="sw"><i style="background:#C8D4DC"></i><div><b>Polished stainless</b><span>#C8D4DC</span></div></div>
+      <div class="sw"><i style="background:#16313E"></i><div><b>Soft grip</b><span>#16313E</span></div></div>
+    </div>
+  </div>
+
+  <div class="palette">
+    <h3>Duck &middot; <code>duck.py</code></h3>
+    <div class="swatches">
+      <div class="sw"><i style="background:#FFD22B"></i><div><b>Body yellow</b><span>#FFD22B</span></div></div>
+      <div class="sw"><i style="background:#FF8A1C"></i><div><b>Beak tangerine</b><span>#FF8A1C</span></div></div>
+      <div class="sw"><i style="background:#16110E"></i><div><b>Eye dark</b><span>#16110E</span></div></div>
+      <div class="sw"><i style="background:#1B4FD8"></i><div><b>Goggle cobalt</b><span>#1B4FD8</span></div></div>
+      <div class="sw"><i style="background:#143AA6"></i><div><b>Cobalt deep</b><span>#143AA6</span></div></div>
+      <div class="sw"><i style="background:#38E6EE"></i><div><b>Lens aqua</b><span>#38E6EE</span></div></div>
+    </div>
+  </div>
+
+  <div class="palette">
+    <h3>Graphics, flow &amp; captions &middot; <code>valve_shot.py</code>, <code>plumbing.py</code>, <code>engine/editorial.py</code></h3>
+    <p class="note">Emissive values are listed as base / emission. The red-orange and yellow arrow colors are not in a shared module yet. Use the dashed swatches so that E02&ndash;E11 match each other.</p>
+    <div class="swatches">
+      <div class="sw"><i style="background:#39C4FF"></i><div><b>Water pressure arrow</b><span>#39C4FF / #159AFF</span></div></div>
+      <div class="sw"><i style="background:#0D9CDA"></i><div><b>Percolation bead</b><span>#0D9CDA / #00A4FA</span></div></div>
+      <div class="sw"><i style="background:#0072AA"></i><div><b>Pressure window</b><span>#0072AA / #009FF5</span></div></div>
+      <div class="sw"><i style="background:#21BAFE"></i><div><b>Inlet pulse</b><span>#21BAFE / #008BDD</span></div></div>
+      <div class="sw"><i style="background:#63FFF1"></i><div><b>Return pulse</b><span>#63FFF1 / #16FDE3</span></div></div>
+      <div class="sw"><i style="background:#FFB934"></i><div><b>Seat highlight</b><span>#FFB934 / #FF8113</span></div></div>
+      <div class="sw proposed"><i style="background:#F2541B"></i><div><b>Soil / load arrow</b><span>#F2541B / #FF3D0F</span></div></div>
+      <div class="sw proposed"><i style="background:#FFD23A"></i><div><b>Tension arrow</b><span>#FFD23A / #FFB400</span></div></div>
+      <div class="sw"><i style="background:#FFFFFF"></i><div><b>Caption fill</b><span>#FFFFFF</span></div></div>
+      <div class="sw"><i style="background:#FFEC15"></i><div><b>Active word</b><span>#FFEC15</span></div></div>
+      <div class="sw"><i style="background:#0A0C10"></i><div><b>Caption keyline</b><span>#0A0C10</span></div></div>
+      <div class="sw"><i style="background:#FFBB4C"></i><div><b>Scale tag bar</b><span>#FFBB4C</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 ─────────────────────────────────────────────────────────── -->
+<section id="lighting">
+  <div class="section-head">
+    <span class="num">04</span>
+    <h2>Lighting by time of day</h2>
+    <p class="kicker"><code>landscape.light_set(st)</code> builds the world and sun from <code>st.time</code>. The world mixes a painted sky dome (seen by the camera) with the Poly Haven HDRI multiplied by a tint (used for lighting and reflections). A 5.8 m softbox in front of the cut face (<code>Cut surface &bull; softbox</code>) keeps the section readable at every time of day.</p>
+  </div>
+
+  <div class="light-card">
+    <div class="imgs"><img src="frames/pool-reference.webp" width="720" height="1280" alt="Day lighting"></div>
+    <div>
+      <h3>Day <span class="badge">TIME = 'day'</span></h3>
+      <p>Clean, high, slightly warm sun with crisp shadows. This is the default for construction and explanation shots (E01&ndash;E09). E07 animates the sun and sky to show a week passing.</p>
+      <div class="ramp"><i style="background:#9DC8DE"></i><i style="background:#459CDD"></i><i style="background:#167CC8"></i><i style="background:#1066B4"></i></div>
+      <dl>
+        <dt>Sun</dt><dd>4.2, angle 2.5&deg;, <span class="chip" style="background:#FFEACC"></span><code>FFEACC</code>, from (&minus;5, &minus;2, 6)</dd>
+        <dt>HDRI</dt><dd>tint <code>C7DDFF</code>, strength 0.39</dd>
+        <dt>Cut softbox</dt><dd><code>F7F2E9</code>, 93 W</dd>
+        <dt>Clouds</dt><dd><code>FAFBFF</code> with a <code>BFD8FA</code> glow of 0.46</dd>
+      </dl>
+    </div>
+  </div>
+
+  <div class="light-card">
+    <div class="imgs"><img src="frames/shot-floor.webp" width="540" height="960" alt="Storm-lit drained pool floor"></div>
+    <div>
+      <h3>Storm <span class="badge">TIME = 'storm'</span></h3>
+      <p>A flat, cold, almost shadowless light under slate clouds. Used for E10&ndash;E11 and the drained floor shot. Plaster switches to <em>Dry quartz</em> and the pavers turn glossy (roughness 0.18) to look rain-wet.</p>
+      <div class="ramp"><i style="background:#98A9B9"></i><i style="background:#637A95"></i><i style="background:#425368"></i><i style="background:#313F57"></i></div>
+      <dl>
+        <dt>Sun</dt><dd>1.05, angle 38&deg; (very soft), <span class="chip" style="background:#D8E9FF"></span><code>D8E9FF</code></dd>
+        <dt>HDRI</dt><dd>tint <code>BDD4F2</code>, strength 0.34</dd>
+        <dt>Cut softbox</dt><dd><code>F7F2E9</code>, 110 W</dd>
+        <dt>Clouds</dt><dd><code>374761</code>, glow 0.04</dd>
+        <dt>Floor shot extras</dt><dd>Service lamp <code>FFEAC6</code> 15 W and a wet-aggregate kicker <code>6CB4FF</code> 6 W, both aimed at the valve</dd>
+      </dl>
+    </div>
+  </div>
+
+  <div class="light-card">
+    <div class="imgs two"><img src="frames/shot-night.webp" width="540" height="960" alt="Night duck shot with caption"><img src="frames/hero.webp" width="900" height="1600" alt="Night duck hero frame"></div>
+    <div>
+      <h3>Night <span class="badge">TIME = 'night'</span></h3>
+      <p>A deep blue sky with warm practical lights. The pool LEDs and the emission in plaster and water ramp up together (frames 8&ndash;12) so the water glows. Clouds are omitted. AgX is applied automatically, at exposure +0.25.</p>
+      <div class="ramp"><i style="background:#526494"></i><i style="background:#203F70"></i><i style="background:#0E1B38"></i><i style="background:#091734"></i></div>
+      <dl>
+        <dt>Moon</dt><dd>sun 0.29, angle 6&deg;, <code>99BAF9</code>; HDRI <code>4565A4</code> at 0.13</dd>
+        <dt>Practicals</dt><dd>Festoon bulbs <span class="chip" style="background:#FFDB93"></span><code>FFDB93</code> (emission <code>FFAD4F</code> 12), point lights <code>FF9049</code> 7.5 W, porch spill <code>FFD098</code> 22 W</dd>
+        <dt>Pool</dt><dd>LED points <span class="chip" style="background:#20DAFF"></span><code>20DAFF</code> keyed 2 &rarr; 117 W (f8&ndash;12), edge bounce <code>81DAFF</code> 11 W, cut softbox <code>A9DEFF</code> 32 W</dd>
+      </dl>
+    </div>
+  </div>
+
+  <div class="light-card">
+    <div class="imgs two"><img src="frames/shot-reveal.webp" width="540" height="960" alt="Golden-hour reveal wide"><img src="frames/sunset.webp" width="900" height="1600" alt="Golden-hour reveal, end frame"></div>
+    <div>
+      <h3>Golden <span class="badge warm">TIME = 'golden'</span></h3>
+      <p>A low, rose-amber sun from the left with pink haze ridges and peach clouds. Used only for the final reveal (look C). It reads as the end of the day and the end of the story.</p>
+      <div class="ramp"><i style="background:#FFE0B6"></i><i style="background:#F7B59C"></i><i style="background:#C186AC"></i><i style="background:#646AA4"></i></div>
+      <dl>
+        <dt>Sun</dt><dd>4.0, angle 3&deg;, <span class="chip" style="background:#FFA35B"></span><code>FFA35B</code>, low from (&minus;8, 1, 3.4)</dd>
+        <dt>HDRI</dt><dd>tint <code>FADAE6</code>, strength 0.49</dd>
+        <dt>Ridges</dt><dd><code>C08071</code>, <code>967777</code>, <code>737458</code></dd>
+        <dt>Clouds</dt><dd><code>EECAB9</code>, glow <code>FFB184</code></dd>
+      </dl>
+    </div>
+  </div>
+
+  <div class="light-card">
+    <div class="imgs two"><img src="frames/shot-valve.webp" width="540" height="960" alt="Valve insert under the inspection lamp"><img src="frames/action-load.webp" width="720" height="1280" alt="Valve under load with blue arrows"></div>
+    <div>
+      <h3>Sump inspection lamp <span class="badge ghost">valve_shot.sump_light</span></h3>
+      <p>Below grade there is no sky. A dark blue-grey world with small, shaped area lights gives polished brass and stainless a bright edge against the dark sump. The groundwater bounce light is keyed to the story: it rises toward the click at frame 151 and then dies away.</p>
+      <dl>
+        <dt>World</dt><dd><span class="chip" style="background:#46637E"></span><code>46637E</code> at 0.26</dd>
+        <dt>Key</dt><dd>Warm inspection key <code>FFE0AE</code> 2.75 W, disk 0.148 m</dd>
+        <dt>Rim / strip</dt><dd>Blue rim <code>84C5FB</code> 2.42 W (rect); left strip <code>FFEAD0</code> 1.14 W; motion edge <code>FFF7E8</code> 0.68 W</dd>
+        <dt>Story light</dt><dd>Groundwater bounce <span class="chip" style="background:#24B8FF"></span><code>24B8FF</code>: 0.07 &rarr; 0.74 (f133) &rarr; 1.08 (f157) &rarr; 0.16</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- 5 ─────────────────────────────────────────────────────────── -->
+<section id="materials">
+  <div class="section-head">
+    <span class="num">05</span>
+    <h2>Materials and textures</h2>
+    <p class="kicker">Everything is a Principled BSDF from <code>st.mat()</code>. A texture is never used raw. It is box-projected in world space, at a fixed real-world size, and mixed into a flat base color, so grain matches across objects and the toy-like palette stays in control.</p>
+  </div>
+  <div class="cols">
+    <div class="prose">
+      <h3>How <code>st.mat(..., texture=key)</code> works</h3>
+      <ul class="tight">
+        <li><code>size</code> is the tile size in metres (for example soil 2.2, gunite 1.3, gravel 0.85, plaster 1.13&ndash;1.32). Close-ups use small sizes, such as the valve shotcrete at 0.224.</li>
+        <li><code>amount</code> is how much of the photo shows over the base hex, scaled by the look (A &times;1.0, B &times;0.16, C &times;1.8, capped at 0.94).</li>
+        <li><code>normal</code> adds luminance-derived bump. Box mapping has no tangents, so the normal maps in the manifest are not wired.</li>
+        <li>Materials are cached by name in <code>st.materials</code>. Use a new name for a variant (for example a wet shotcrete that cures), or you will silently get the existing material back.</li>
+      </ul>
+    </div>
+    <div class="prose">
+      <h3>Toy-like environment vs believable hardware</h3>
+      <div class="do-dont">
+        <div class="do"><h4>Environment: simplify</h4><ul>
+          <li>Faceted firs, round shrub clusters, lobed clouds</li>
+          <li>Flat colors with little texture (grass amount 0.22, cedar 0.14)</li>
+          <li>Rough surfaces (0.77&ndash;0.96)</li>
+          <li>Repeated, instanced shapes</li>
+        </ul></div>
+        <div class="dont"><h4>Hardware: be real</h4><ul>
+          <li>True dimensions (2&Prime; Sch40 PVC, OD 60.3 mm)</li>
+          <li>Bevels with weighted normals, no razor edges</li>
+          <li>Metals 0.8&ndash;0.92 metallic, roughness 0.2&ndash;0.35</li>
+          <li>Working parts: threads, unions, springs</li>
+        </ul></div>
+      </div>
+      <p>Soil, concrete and stone sit between the two: textured enough to read as material (amount 0.38&ndash;0.58) but tinted toward the palette.</p>
+    </div>
+  </div>
+
+  <h3>Texture set &middot; <code>blender/engine/assets/materials/manifest.json</code></h3>
+  <p>All textures are 1k JPEGs from Poly Haven under CC0-1.0, renamed with their SHA-256 prefix. The manifest records the source URL, authors, byte size and full hash. <code>studio.LIBRARY</code> loads it.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Key</th><th>Poly Haven asset</th><th>Authors</th><th>Used for</th><th>License</th><th>File &middot; sha256</th></tr></thead>
+      <tbody>
+        <tr><td><code>grass</code></td><td><a href="https://polyhaven.com/a/leafy_grass">Leafy Grass</a></td><td>Charlotte Baglioni</td><td>Lawn</td><td>CC0-1.0</td><td><code>grass-cfa40bc9&hellip;</code></td></tr>
+        <tr><td><code>soil</code></td><td><a href="https://polyhaven.com/a/excavated_soil_wall">Excavated Soil Wall</a></td><td>Amal Kumar</td><td>Garden soil, loam in the section</td><td>CC0-1.0</td><td><code>soil-5840562e&hellip;</code></td></tr>
+        <tr><td><code>clay</code></td><td><a href="https://polyhaven.com/a/brown_mud_02">Brown Mud 02</a></td><td>Rob Tuytel</td><td>Clay, deep earth, mud</td><td>CC0-1.0</td><td><code>clay-058b6f12&hellip;</code></td></tr>
+        <tr><td><code>gunite</code></td><td><a href="https://polyhaven.com/a/rough_concrete">Rough Concrete</a></td><td>Dimitrios Savva</td><td>Gunite shell, shotcrete</td><td>CC0-1.0</td><td><code>gunite-dd7fc03e&hellip;</code> (+ normal <code>54c85854&hellip;</code>)</td></tr>
+        <tr><td><code>coping</code></td><td><a href="https://polyhaven.com/a/beige_wall_001">Beige Wall 001</a></td><td>Dimitrios Savva, Rico Cilliers</td><td>Limestone coping, flagstone</td><td>CC0-1.0</td><td><code>coping-72104704&hellip;</code> (+ normal <code>cec747be&hellip;</code>)</td></tr>
+        <tr><td><code>fence</code></td><td><a href="https://polyhaven.com/a/japanese_cedar_planks">Japanese Cedar Planks</a></td><td>Charlotte Baglioni, Rico Cilliers</td><td>Cedar fence</td><td>CC0-1.0</td><td><code>fence-cce8e8c5&hellip;</code></td></tr>
+        <tr><td><code>gravel</code></td><td><a href="https://polyhaven.com/a/gravel">Gravel</a></td><td>Dimitrios Savva</td><td>Drainage bed, grit</td><td>CC0-1.0</td><td><code>gravel-9f668e79&hellip;</code></td></tr>
+        <tr><td><code>plaster</code></td><td><a href="https://polyhaven.com/a/white_plaster_02">White Plaster 02</a></td><td>Rob Tuytel</td><td>Quartz plaster (wet and dry)</td><td>CC0-1.0</td><td><code>plaster-a1ebbe09&hellip;</code> (+ normal <code>eb572ca3&hellip;</code>)</td></tr>
+        <tr><td><code>sky</code></td><td><a href="https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky">Kloofendal 48d Partly Cloudy (Pure Sky)</a></td><td>Greg Zaal, Jarod Guest</td><td>HDRI for lighting and reflections</td><td>CC0-1.0</td><td><code>sky-fd94c849&hellip;.hdr</code></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 6 ─────────────────────────────────────────────────────────── -->
+<section id="camera">
+  <div class="section-head">
+    <span class="num">06</span>
+    <h2>Camera language and framing</h2>
+    <p class="kicker">Portrait 9:16 at 1080 &times; 1920. The subject fills the frame, the caption band stays clear, and every move is eased and has a reason: reveal, follow or push in on the moment.</p>
+  </div>
+  <div class="cols">
+    <div class="prose">
+      <h3>The rig: <code>direct.camera(st, keys, fstop, focus)</code></h3>
+      <ul class="tight">
+        <li>Keys are <code>[(frame, (pos), (target), lens_mm)]</code>. The camera tracks an <em>Aim</em> empty that follows the targets, and the focus distance is keyed to it, so focus follows the action unless you pass a <code>focus</code> object (the duck, for example).</li>
+        <li>Vertical sensor fit, 36 mm sensor height, 8 aperture blades, clip start 9 mm (safe for macro work).</li>
+        <li>Lenses from 26 mm (wide yard) to 44 mm (inserts). Avoid wider than about 24 mm, because it distorts the toy world.</li>
+        <li>Bezier interpolation between keys gives the eased feel. Add intermediate keys to make a move settle, not to add more motion.</li>
+      </ul>
+      <h3>Depth of field (the pilot values)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Shot type</th><th>Preset</th><th class="num">f-stop</th><th>Lens</th></tr></thead>
+          <tbody>
+            <tr><td>Floor section (descends to the valve)</td><td><code>floor</code></td><td class="num">5.7</td><td>26.5 &rarr; 42 mm</td></tr>
+            <tr><td>Yard wide / reveal pull-out</td><td><code>wide</code></td><td class="num">5.2</td><td>32 &rarr; 26.1 mm</td></tr>
+            <tr><td>Equipment pad</td><td><code>machine</code></td><td class="num">4.5</td><td>31 mm</td></tr>
+            <tr><td>Cutaway section drift</td><td><code>section</code></td><td class="num">3.8</td><td>31 &rarr; 32 mm</td></tr>
+            <tr><td>Duck close-up</td><td><code>float</code></td><td class="num">2.2</td><td>43 &rarr; 41 mm</td></tr>
+            <tr><td>Valve macro insert</td><td><code>valve</code></td><td class="num">7.1</td><td>42&ndash;44 mm</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Rule of thumb: f/4&ndash;6 for wides, f/2&ndash;3 for close-ups. The valve uses f/7.1 because at macro distance that is already shallow.</p>
+    </div>
+    <div class="prose">
+      <h3>Framing rules</h3>
+      <div class="strip two">
+        <figure class="frame-guide"><img src="frames/shot-floor.webp" width="540" height="960" alt="Floor shot with caption band overlay"><span class="band"><span>caption band</span></span><figcaption><b>Caption band</b> y = 1360&ndash;1540 px (71&ndash;80%). Keep faces, arrows and the key action out of it.</figcaption></figure>
+        <figure class="frame-guide"><img src="frames/pool-reference.webp" width="720" height="1280" alt="Pool wide with caption band overlay"><span class="band"><span>caption band</span></span><figcaption><b>Wides</b> put the waterline and section in the upper two thirds. Soil can fill below.</figcaption></figure>
+      </div>
+      <ul class="tight">
+        <li>Keep the subject large. Do not leave half the frame as empty sky. Tilt down or push in.</li>
+        <li>The cutaway is seen from &minus;Y. Keep the camera in front of the cut plane and slightly above grade for yard shots.</li>
+        <li>Moves land on the beat. Time arrivals to <code>sound_attacks_local_frame</code>, and hold still during <code>silence_local</code>.</li>
+        <li>During construction, keep a slow drift (a few centimetres per second) so the time-lapse feels shot, not spawned.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Action sequence: the valve insert (<code>valve_shot.LENS</code>, click at frame 151)</h3>
+  <p>The camera pushes in from 44 mm while groundwater pressure builds, holds almost still through the click, then rises and pulls back as water floods in. Four beats show the structure every mechanism shot should follow: <strong>load &rarr; release &rarr; flow &rarr; rest</strong>.</p>
+  <div class="strip four">
+    <figure><img src="frames/action-load.webp" width="720" height="1280" alt="Load: pressure arrows push up"><figcaption><b>Load</b> &middot; f141. Blue arrows rise and the water column climbs behind the spring.</figcaption></figure>
+    <figure><img src="frames/action-lift.webp" width="720" height="1280" alt="Lift: the disk lifts"><figcaption><b>Release</b> &middot; f154. The disk lifts 28 mm, the spring compresses and the arrows shrink away.</figcaption></figure>
+    <figure><img src="frames/action-flow.webp" width="720" height="1280" alt="Flow: water floods out"><figcaption><b>Flow</b> &middot; f171. Water fans out over the rim with spray beads.</figcaption></figure>
+    <figure><img src="frames/action-rest.webp" width="720" height="1280" alt="Rest: valve reseated under water"><figcaption><b>Rest</b> &middot; f257. The valve is reseated, the pool is flooded and the camera pulls back.</figcaption></figure>
+  </div>
+</section>
+
+<!-- 7 ─────────────────────────────────────────────────────────── -->
+<section id="graphics">
+  <div class="section-head">
+    <span class="num">07</span>
+    <h2>Arrows, graphics and captions</h2>
+    <p class="kicker">Color carries meaning. An arrow&rsquo;s color tells the viewer what is pushing before they read a word.</p>
+  </div>
+  <div class="arrow-row">
+    <div class="arrow-card">
+      <svg viewBox="0 0 46 62" aria-hidden="true"><polygon points="17.4,60 28.6,60 28.6,26.4 36.3,26.4 23,2 9.7,26.4 17.4,26.4" fill="#39C4FF" stroke="#159AFF" stroke-width="1.5" stroke-linejoin="round"/></svg>
+      <h4>Blue: water pressure</h4>
+      <p>Groundwater, hydrostatic pressure, water flow. Used in the pilot valve shot and for E11 buoyancy.</p>
+      <div class="hex">#39C4FF &middot; emission #159AFF &times; 0.92</div>
+    </div>
+    <div class="arrow-card">
+      <svg viewBox="0 0 46 62" aria-hidden="true"><polygon points="17.4,60 28.6,60 28.6,26.4 36.3,26.4 23,2 9.7,26.4 17.4,26.4" fill="#F2541B" stroke="#FF3D0F" stroke-width="1.5" stroke-linejoin="round" transform="rotate(180 23 31)"/></svg>
+      <h4>Red-orange: soil and load</h4>
+      <p>Wet soil pushing in (E02), weight of the shell (E11), earth loads on walls.</p>
+      <div class="hex">#F2541B &middot; emission #FF3D0F (proposed)</div>
+    </div>
+    <div class="arrow-card">
+      <svg viewBox="0 0 62 62" aria-hidden="true"><g fill="#FFD23A" stroke="#C99400" stroke-width="1.5" stroke-linejoin="round"><polygon points="2,31 18,20 18,27 29,27 29,35 18,35 18,42"/><polygon points="60,31 44,20 44,27 33,27 33,35 44,35 44,42"/></g></svg>
+      <h4>Yellow: tension</h4>
+      <p>Pulling apart: shifting earth stretching a plain wall (E03), steel taking tension (E04).</p>
+      <div class="hex">#FFD23A &middot; emission #FFB400 (proposed)</div>
+    </div>
+  </div>
+  <div class="cols">
+    <div class="prose">
+      <h3>Arrow construction (<code>valve_shot.arrow()</code>)</h3>
+      <ul class="tight">
+        <li>A 3D prism, not a decal: the head is 0.46&times; the length wide, the shaft 0.19&times;, depth 0.086&times;, with a 0.016&times; bevel. It is chunky, readable at phone size and catches light on its edges.</li>
+        <li>Emissive material (strength about 0.9) so it stays bright in any light. <code>visible_shadow = False</code> so it never darkens the scene.</li>
+        <li><strong>Grow in with overshoot:</strong> scale 0 &rarr; 1.10 in about 6 frames &rarr; 1.0 at +9, while traveling along its own direction. Stagger pairs by about 5 frames.</li>
+        <li><strong>Exit fast:</strong> shrink to 0 over about 7 frames at the release beat. Arrows never fade slowly.</li>
+        <li>Size arrows to the subject (valve 45 mm, yard-scale arrows 0.3&ndash;0.8 m). Show one direction per force, and never more than four arrows on screen.</li>
+      </ul>
+      <h3>Other graphic devices</h3>
+      <ul class="tight">
+        <li><strong>Flow dashes</strong> in pipes: emissive pulses that travel along the PVC run (<code>plumbing.filtration(st, animate=True)</code>), blue for suction and cyan for return.</li>
+        <li><strong>Highlight glow</strong> on a load-bearing contact (the amber O-ring, <code>FFB934</code> / <code>FF8113</code>), switched on only for the beat.</li>
+        <li><strong>Beads and spray</strong>: small emissive spheres that grow, travel and shrink. They are particles, not solids.</li>
+      </ul>
+    </div>
+    <div class="prose">
+      <h3>Captions (<code>engine/editorial.py</code>, composited after render)</h3>
+      <div class="caption-demo">
+        <span class="scale-tag">ILLUSTRATIVE SCALE</span>
+        <div class="cap">When pressure <em>spikes</em></div>
+      </div>
+      <ul class="tight">
+        <li><strong>Montserrat at weight 900</strong>, 90 px on a 1080 px frame. The line shrinks to fit 88.2% of the width, centred, with its baseline centre at y = 1490.</li>
+        <li>White fill, a 10.5 px <code>#0A0C10</code> keyline, and a soft drop shadow (8 px down, 8 px blur).</li>
+        <li>The <strong>active word is yellow <code>#FFEC15</code></strong> and changes on each word&rsquo;s start time from <code>cues-full.json</code> (pilot: <code>cues.json</code>). It is painted after the shared stroke, so outlines never cut into neighbouring letters.</li>
+        <li>An <em>ILLUSTRATIVE SCALE</em> tag (Montserrat 730, 24 px, amber bar <code>#FFBB4C</code> on a dark pill) marks shots where scale is exaggerated, such as the valve insert.</li>
+        <li>Captions are never rendered in Blender. Leave the band clean and editorial will add them.</li>
+      </ul>
+      <figure><img src="frames/shot-valve.webp" width="540" height="960" alt="Valve frame with caption and scale tag" style="max-width:300px"><figcaption><b>In context.</b> Caption in the band, scale tag top right, arrows clear of both.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 8 ─────────────────────────────────────────────────────────── -->
+<section id="assets">
+  <div class="section-head">
+    <span class="num">08</span>
+    <h2>Asset library</h2>
+    <p class="kicker">Six props, packed with previews in <code>output/ConcreteBoat/Concrete-Boat-Assets.blend</code> (rebuild with <code>blender/bin/library.sh</code>). In a shot, call the builder directly. Each one only adds objects and never touches lights, camera or render settings.</p>
+  </div>
+  <div class="assets">
+    <article class="asset">
+      <img src="frames/duck.webp" width="640" height="640" alt="Goggled rubber duck">
+      <div class="body">
+        <h3>Goggled duck</h3>
+        <span class="fn">duck.make_duck() &rarr; Empty &ldquo;Duck&rdquo;</span>
+        <p>Yellow vinyl, a waterline pivot and removable cobalt goggles. Source mesh by Plat251, CC0.</p>
+        <p class="facts">0.228 &times; 0.32 &times; 0.305 m. Origin at the waterline, faces &minus;Y. Source: <a href="https://polyhaven.com/a/rubber_duck_toy">Rubber Duck Toy</a> by Plat251 on Poly Haven, CC0 1.0. The files are unmodified and hashed in <code>assets/duck/SHA256SUMS</code>; the diffuse map is used only as a beak and eye mask.</p>
+      </div>
+    </article>
+    <article class="asset">
+      <img src="frames/equipment.webp" width="640" height="640" alt="Pool pump and filter on a pad">
+      <div class="body">
+        <h3>Pool pump and filter</h3>
+        <span class="fn">equipment.make_equipment() &rarr; &ldquo;Equipment&rdquo;</span>
+        <p>Connected motor, strainer, union fittings, pressure gauge and cartridge filter. Origin at grade.</p>
+        <p class="facts">2.05 &times; 1.15 m pad, 2&Prime; Sch40 loop. Animatable: <code>EQ_Pipe_*</code> for flow highlights, <code>EQ_BallValve_Handle</code>, <code>EQ_Gauge_Needle</code>, <code>EQ_Pump_Lid</code>. Props <code>suction_stub</code> and <code>return_stub</code> mark where the ground pipes connect.</p>
+      </div>
+    </article>
+    <article class="asset">
+      <img src="frames/hrv.webp" width="640" height="640" alt="Hydrostatic relief valve cutaway">
+      <div class="body">
+        <h3>Relief valve (HRV)</h3>
+        <span class="fn">equipment.make_valve(open_fraction) &rarr; &ldquo;HRV&rdquo;</span>
+        <p>Cutaway with a real compression spring. Adjust HRV open_fraction from 0 to 1 for 28 mm of lift.</p>
+        <p class="facts">Disk top is flush with the pool floor at Z = 0, and the half shell reads from &minus;Y. Animate only <code>root["open_fraction"]</code>. Drivers move the disk and the spring&rsquo;s &ldquo;Compressed&rdquo; shape key.</p>
+      </div>
+    </article>
+    <article class="asset">
+      <img src="frames/hose.webp" width="640" height="640" alt="Coiled green garden hose">
+      <div class="body">
+        <h3>Garden hose</h3>
+        <span class="fn">engine.construction.make_hose() &rarr; &ldquo;Hose&rdquo;</span>
+        <p>Green 30 mm hose. The brass mouth is at the origin. Repose the editable spline for the rim shot.</p>
+        <p class="facts">3.512 m Bezier spline (<code>Hose_Spline</code>). Hose green <code>2CB65E</code>, turned brass <code>D9A74A</code>. E01 fills the hole with it.</p>
+      </div>
+    </article>
+    <article class="asset">
+      <img src="frames/nozzle.webp" width="640" height="640" alt="Orange shotcrete nozzle">
+      <div class="body">
+        <h3>Shotcrete nozzle</h3>
+        <span class="fn">engine.construction.make_nozzle() &rarr; &ldquo;Nozzle&rdquo;</span>
+        <p>Orange shotcrete tip with a separate blue feed line. Sprays along local +X. Turn Nozzle_Tap about Z.</p>
+        <p class="facts">Emission axis +X (custom prop <code>emission_axis</code>). Aim the spray cone along it in E04. Concrete grows only where the cone has passed.</p>
+      </div>
+    </article>
+    <article class="asset">
+      <img src="frames/trowel.webp" width="640" height="640" alt="Stainless plaster trowel">
+      <div class="body">
+        <h3>Plaster trowel</h3>
+        <span class="fn">engine.construction.make_trowel() &rarr; &ldquo;Trowel&rdquo;</span>
+        <p>Stainless finishing trowel, 360 mm long. The origin sits at the underside of the plate.</p>
+        <p class="facts">Blade 360 &times; 115 &times; 1.9 mm. Put the origin on the surface being plastered. The plaster front follows the blade&rsquo;s trailing edge in E06.</p>
+      </div>
+    </article>
+  </div>
+  <p style="margin-top:1.6em">Scene builders used with these props: <code>landscape.light_set/garden</code>, <code>basin.substrate/shell/finish/fittings/rockbed/complete_pool</code>, <code>water.build_water</code> (surface <code>SURFACE = -0.125</code>, cut <code>FRONT = -1.6</code>), <code>plumbing.filtration</code>.</p>
+</section>
+
+<!-- 9 ─────────────────────────────────────────────────────────── -->
+<section id="policy">
+  <div class="section-head">
+    <span class="num">09</span>
+    <h2>Asset policy</h2>
+    <p class="kicker">Look for an existing asset first, and build a new one only when it has to move or explain something. Every file that comes in must have a verified license and hash.</p>
+  </div>
+  <ol class="steps">
+    <li><b>Search for CC0 or permissive assets first.</b> Poly Haven (CC0) is the default source for textures, HDRIs and props. Other CC0 libraries such as ambientCG are fine. CC-BY is acceptable only if the attribution is recorded. Do not use &ldquo;free for personal use&rdquo;, editorial-only or unclear licenses.</li>
+    <li><b>Build selectively.</b> Model the part yourself when it has to move or explain a mechanism (the valve spring, the PVC loop, the equipment pad, rebar, the shotcrete build-up), or when no matching asset exists in the style. A downloaded mesh that cannot be cut, rigged or animated correctly is worse than a clean procedural one.</li>
+    <li><b>Restyle, do not repaint.</b> Keep source files unmodified. Apply the Concrete Boat palette in the material, as <code>duck.py</code> does by using the duck&rsquo;s diffuse map only as a mask.</li>
+    <li><b>Verify and record.</b> Save the license text and a <code>SOURCE.md</code> (page URL, author, date fetched, API hash) next to the files. Add SHA-256 sums (<code>sha256sum -c SHA256SUMS</code>), or add an entry to <code>assets/materials/manifest.json</code> with <code>sha256</code>, <code>bytes</code>, <code>url</code> and <code>license</code>. Name texture files with their hash prefix.</li>
+    <li><b>Pack on save.</b> Shot files are saved with <code>pack_all()</code>. The MCP check fails if any image is unpacked.</li>
+  </ol>
+</section>
+
+<!-- 10 ────────────────────────────────────────────────────────── -->
+<section id="workflow">
+  <div class="section-head">
+    <span class="num">10</span>
+    <h2>Workflow</h2>
+    <p class="kicker">One module per shot, one runner, small previews, and an MCP check on the saved file. The lead does the final renders.</p>
+  </div>
+  <div class="cols">
+    <div class="prose">
+      <h3>The shot contract (<code>blender/episode.py</code>)</h3>
+      <p>Each shot in <code>blender/episode.json</code> has <code>label</code>, <code>frames</code> (local 1..N), <code>narration</code>, <code>word_starts_local_frame</code>, <code>sound_attacks_local_frame</code> (foley already in the mix, so the animation must land on these exact frames) and <code>silence_local</code> (a pause where the visual moment should breathe).</p>
+<pre><code><span class="c"># blender/shots/rebar_gunite.py  (id without the Exx- prefix)</span>
+LOOK = 'reference'      <span class="c"># reference | soft | cinema</span>
+TIME = 'day'            <span class="c"># day | golden | night | storm</span>
+
+def build(st, shot):
+    <span class="c"># world + lights, geometry, animation, camera</span>
+    from landscape import light_set, garden
+    from engine.render import camera
+    light_set(st)
+    garden(st)
+    beat = shot['sound_attacks_local_frame']
+    ...
+    camera(st, keys, fstop=5.2)</code></pre>
+      <p>The runner has already applied <code>engine.render.configure()</code> (Cycles, 30 fps, denoise, view transform) and set the range to 1..frames before <code>build()</code> runs. Keep pool-specific behavior in the project shots. Place reusable actions in the shared engine.</p>
+    </div>
+    <div class="prose">
+      <h3>Shell commands (from the repo root)</h3>
+<pre><code><span class="c"># Preview stills: projects/backyard pool/work/episode/previews/&lt;label&gt;/NNNN.png</span>
+blender/bin/shot.sh E04-rebar_gunite --frames 1,40,120 --width 360 --samples 12
+
+<span class="c"># Construction in-between strip (every 4-6 frames)</span>
+blender/bin/shot.sh E04-rebar_gunite --frames 119,124,129,134 --width 270 --samples 8
+
+<span class="c"># Save a packed .blend: projects/backyard pool/work/review/&lt;label&gt;.blend</span>
+blender/bin/shot.sh E04-rebar_gunite --save --build-only --out "projects/backyard pool/work/review"
+
+<span class="c"># Original master settings in a separate review folder</span>
+blender/bin/shot.sh E04-rebar_gunite --width 1080 --samples 38 --blur --anim --save --out "projects/backyard pool/work/review"
+
+<span class="c"># MCP file checks (pilot files and asset library)</span>
+blender/bin/check-pool.sh 00-Floor library
+
+<span class="c"># Rebuild this guide (add --refresh after a new render, --pdf to print)</span>
+python "projects/backyard pool/blender/guide.py"</code></pre>
+      <ul class="tight">
+        <li>Renders share one GPU through a lock (<code>work/.gpu.lock</code>). Keep previews at 360 px and &le;16 samples, with a few frames per call.</li>
+        <li>Open every preview and check: frame filled, caption band clear, beat on the sound frame, layer order correct.</li>
+        <li>Check saved files with the Blender MCP (<code>get_blendfile_summary_*_for_cli</code>, <code>execute_blender_code_for_cli</code>). <code>projects/backyard pool/blender/inspect_pool.py</code> shows the pattern: frame range, 1080 &times; 1920 at 30 fps, camera present, no unpacked images, rig positions.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Episode map and continuity</h3>
+  <p>The first frame of each shot must match the last frame of the previous one.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Shot</th><th class="num">Frames</th><th>Time</th><th>Sound beats (local frame)</th><th>Ends on</th></tr></thead>
+      <tbody>
+        <tr><td><code>E01-hole_hose</code></td><td class="num">180</td><td>day</td><td>earth_dig 11 &middot; hose_fill 80 &middot; ducky_plop_squeak 147</td><td>Muddy water in a raw hole, hose, duck</td></tr>
+        <tr><td><code>E02-mud_collapse</code></td><td class="num">165</td><td>day</td><td>silence 16&ndash;39 &middot; mud_slump_squelch 46 &middot; ducky_groan 89</td><td>Walls caved in, duck half-buried</td></tr>
+        <tr><td><code>E03-plain_concrete</code></td><td class="num">195</td><td>day</td><td>slab_slam 24 &middot; silence 94&ndash;112 &middot; brittle_snap_burst 112</td><td>Cracked plain wall</td></tr>
+        <tr><td><code>E04-rebar_gunite</code></td><td class="num">240</td><td>day</td><td>gravel_dump 16 &middot; rebar_clink_seq 37 &middot; shotcrete_roar 119 &middot; lock_chime 209</td><td>Bare gunite shell on gravel (<code>basin.shell</code>)</td></tr>
+        <tr><td><code>E05-porous_leak</code></td><td class="num">180</td><td>day</td><td>pore_drip 46 &middot; ducky_sad_squeak 156</td><td>Leaking shell, level dropped</td></tr>
+        <tr><td><code>E06-plaster_tile</code></td><td class="num">210</td><td>day</td><td>trowel_swish 6 &middot; tile_pop_seq 69 &middot; coping_thud_seq 131 &middot; seal_chime 193</td><td>Finished, empty pool</td></tr>
+        <tr><td><code>E07-green_swamp</code></td><td class="num">165</td><td>day, time-lapse</td><td>sun_sweep_ticks 36 &middot; swamp_glug 101</td><td>Green, algae-filled water</td></tr>
+        <tr><td><code>E08-skimmer_filter</code></td><td class="num">165</td><td>day</td><td>pvc_snap_seq 6 &middot; skimmer_gulp 51 &middot; pump_spinup 96</td><td>Water starting to clear</td></tr>
+        <tr><td><code>E09-return_jets</code></td><td class="num">120</td><td>day</td><td>jet_clean_chime 21</td><td>Clean pool, as in the pool-reference frame</td></tr>
+        <tr><td><code>E10-storm_drain</code></td><td class="num">180</td><td>storm</td><td>thunder_rain_flip 1 &middot; drain_slurp 91</td><td>Empty shell, high groundwater</td></tr>
+        <tr><td><code>E11-buoyancy_boss</code></td><td class="num">285</td><td>storm</td><td>hydraulic_hum 56 &middot; silence 121&ndash;148 &middot; pool_popout_heave 148 &middot; ducky_launch_squeak 204</td><td>Shell popped out, held wide</td></tr>
+        <tr><td><code>00-Floor / 01-Valve</code> &#10003;</td><td class="num">270</td><td>storm &rarr; sump lamp</td><td>brass_valve_click 151 &middot; equalize_water_rush 155 &middot; balance_chime 216</td><td>Pilot (done)</td></tr>
+        <tr><td><code>02-Night</code> &#10003;</td><td class="num">150</td><td>night</td><td>led_relay_click 6 &middot; night_water_hum 9</td><td>Pilot (done)</td></tr>
+        <tr><td><code>03-Reveal</code> &#10003;</td><td class="num">150</td><td>golden, look C</td><td>final_chime 76</td><td>Pilot (done)</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+</main>
+
+<footer class="colophon">
+  <div class="wrap">
+    <p>Concrete Boat style guide. Stills are WebP extracts from the approved pilot render, the look tests and the asset library (<code>projects/backyard pool/blender/guide.py --refresh</code>). Set in Montserrat (SIL Open Font License 1.1; the license text is embedded in the bundled file). Textures, HDRI and the duck source are CC0 from Poly Haven. Hex values come from <code>studio.py</code>, <code>landscape.py</code>, <code>basin.py</code>, <code>water.py</code>, <code>valve_shot.py</code>, <code>plumbing.py</code>, <code>engine/construction.py</code>, <code>duck.py</code> and <code>engine/editorial.py</code>.</p>
+  </div>
+</footer>
+
+</body>
+</html>

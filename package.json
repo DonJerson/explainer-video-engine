@@ -16,7 +16,10 @@
     "bend:viewer": "BEND=1 npm run standalone && BEND=1 node tools/viewer.test.mjs",
     "turn": "export TURN=1 WIDTH=${WIDTH:-1080} SAMPLES=${SAMPLES:-7} DIR=\"${DIR:-work/turn}\" && npm run capture && sh tools/encode.sh",
     "turn:viewer": "TURN=1 npm run standalone && TURN=1 node tools/viewer.test.mjs",
-    "catalog": "node tools/assets.mjs catalog"
+    "catalog": "node tools/assets.mjs catalog",
+    "blender:setup": "sh blender/bin/setup.sh",
+    "blender:smoke": "sh blender/bin/smoke-test.sh",
+    "blender:bridge": "sh blender/bin/bridge.sh"
   },
   "dependencies": {
     "@fontsource/barlow-condensed": "^5.3.1",

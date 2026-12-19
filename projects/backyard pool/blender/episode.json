@@ -1,0 +1,1244 @@
+{
+ "title": "Concrete Boat",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "note": "Local frame 1 is the first frame of a shot. Global frames are zero-based [start, end). Timing follows the recorded score and the mixed audio.",
+ "shots": [
+  {
+   "id": "hole_hose",
+   "label": [
+    "E01-hole_hose"
+   ],
+   "built": false,
+   "global_frames": [
+    0,
+    180
+   ],
+   "frames": 180,
+   "lighting": "daylight",
+   "narration": "If you dig a backyard hole and drop in a garden hose, you already have a swimming pool.",
+   "sound_attacks_local_frame": {
+    "earth_dig": 11,
+    "hose_fill": 80,
+    "ducky_plop_squeak": 147
+   },
+   "silence_local": null,
+   "word_starts_local_frame": [
+    {
+     "word": "If",
+     "local_frame": 2
+    },
+    {
+     "word": "you",
+     "local_frame": 8
+    },
+    {
+     "word": "dig",
+     "local_frame": 11
+    },
+    {
+     "word": "a",
+     "local_frame": 17
+    },
+    {
+     "word": "backyard",
+     "local_frame": 19
+    },
+    {
+     "word": "hole",
+     "local_frame": 32
+    },
+    {
+     "word": "and",
+     "local_frame": 43
+    },
+    {
+     "word": "drop",
+     "local_frame": 47
+    },
+    {
+     "word": "in",
+     "local_frame": 58
+    },
+    {
+     "word": "a",
+     "local_frame": 60
+    },
+    {
+     "word": "garden",
+     "local_frame": 62
+    },
+    {
+     "word": "hose,",
+     "local_frame": 74
+    },
+    {
+     "word": "you",
+     "local_frame": 90
+    },
+    {
+     "word": "already",
+     "local_frame": 95
+    },
+    {
+     "word": "have",
+     "local_frame": 105
+    },
+    {
+     "word": "a",
+     "local_frame": 111
+    },
+    {
+     "word": "swimming",
+     "local_frame": 114
+    },
+    {
+     "word": "pool.",
+     "local_frame": 126
+    }
+   ]
+  },
+  {
+   "id": "mud_collapse",
+   "label": [
+    "E02-mud_collapse"
+   ],
+   "built": false,
+   "global_frames": [
+    180,
+    345
+   ],
+   "frames": 165,
+   "lighting": "daylight",
+   "narration": "For about ten seconds. Wet dirt gets heavy and caves straight in.",
+   "sound_attacks_local_frame": {
+    "mud_slump_squelch": 46,
+    "ducky_groan": 89
+   },
+   "silence_local": [
+    16,
+    39
+   ],
+   "word_starts_local_frame": [
+    {
+     "word": "For",
+     "local_frame": 2
+    },
+    {
+     "word": "about",
+     "local_frame": 7
+    },
+    {
+     "word": "ten",
+     "local_frame": 14
+    },
+    {
+     "word": "seconds.",
+     "local_frame": 23
+    },
+    {
+     "word": "Wet",
+     "local_frame": 48
+    },
+    {
+     "word": "dirt",
+     "local_frame": 54
+    },
+    {
+     "word": "gets",
+     "local_frame": 61
+    },
+    {
+     "word": "heavy",
+     "local_frame": 69
+    },
+    {
+     "word": "and",
+     "local_frame": 78
+    },
+    {
+     "word": "caves",
+     "local_frame": 82
+    },
+    {
+     "word": "straight",
+     "local_frame": 93
+    },
+    {
+     "word": "in.",
+     "local_frame": 102
+    }
+   ]
+  },
+  {
+   "id": "plain_concrete",
+   "label": [
+    "E03-plain_concrete"
+   ],
+   "built": false,
+   "global_frames": [
+    345,
+    540
+   ],
+   "frames": 195,
+   "lighting": "daylight",
+   "narration": "So you pour concrete walls to hold the dirt. Except shifting earth pulls concrete apart and snaps it.",
+   "sound_attacks_local_frame": {
+    "slab_slam": 24,
+    "brittle_snap_burst": 112
+   },
+   "silence_local": [
+    94,
+    112
+   ],
+   "word_starts_local_frame": [
+    {
+     "word": "So",
+     "local_frame": 2
+    },
+    {
+     "word": "you",
+     "local_frame": 10
+    },
+    {
+     "word": "pour",
+     "local_frame": 13
+    },
+    {
+     "word": "concrete",
+     "local_frame": 22
+    },
+    {
+     "word": "walls",
+     "local_frame": 39
+    },
+    {
+     "word": "to",
+     "local_frame": 51
+    },
+    {
+     "word": "hold",
+     "local_frame": 55
+    },
+    {
+     "word": "the",
+     "local_frame": 62
+    },
+    {
+     "word": "dirt.",
+     "local_frame": 65
+    },
+    {
+     "word": "Except",
+     "local_frame": 90
+    },
+    {
+     "word": "shifting",
+     "local_frame": 103
+    },
+    {
+     "word": "earth",
+     "local_frame": 114
+    },
+    {
+     "word": "pulls",
+     "local_frame": 122
+    },
+    {
+     "word": "concrete",
+     "local_frame": 133
+    },
+    {
+     "word": "apart",
+     "local_frame": 146
+    },
+    {
+     "word": "and",
+     "local_frame": 160
+    },
+    {
+     "word": "snaps",
+     "local_frame": 164
+    },
+    {
+     "word": "it.",
+     "local_frame": 177
+    }
+   ]
+  },
+  {
+   "id": "rebar_gunite",
+   "label": [
+    "E04-rebar_gunite"
+   ],
+   "built": false,
+   "global_frames": [
+    540,
+    795
+   ],
+   "frames": 255,
+   "lighting": "daylight",
+   "narration": "Steel handles pulling better than stone. So you tie a steel cage, then blast concrete right through it. That is reinforced concrete.",
+   "sound_attacks_local_frame": {
+    "gravel_dump": 16,
+    "rebar_clink_seq": 37,
+    "shotcrete_roar": 119,
+    "lock_chime_587": 209
+   },
+   "silence_local": null,
+   "word_starts_local_frame": [
+    {
+     "word": "Steel",
+     "local_frame": 2
+    },
+    {
+     "word": "handles",
+     "local_frame": 15
+    },
+    {
+     "word": "pulling",
+     "local_frame": 29
+    },
+    {
+     "word": "better",
+     "local_frame": 39
+    },
+    {
+     "word": "than",
+     "local_frame": 48
+    },
+    {
+     "word": "stone.",
+     "local_frame": 54
+    },
+    {
+     "word": "So",
+     "local_frame": 72
+    },
+    {
+     "word": "you",
+     "local_frame": 76
+    },
+    {
+     "word": "tie",
+     "local_frame": 80
+    },
+    {
+     "word": "a",
+     "local_frame": 88
+    },
+    {
+     "word": "steel",
+     "local_frame": 92
+    },
+    {
+     "word": "cage,",
+     "local_frame": 102
+    },
+    {
+     "word": "then",
+     "local_frame": 116
+    },
+    {
+     "word": "blast",
+     "local_frame": 122
+    },
+    {
+     "word": "concrete",
+     "local_frame": 135
+    },
+    {
+     "word": "right",
+     "local_frame": 152
+    },
+    {
+     "word": "through",
+     "local_frame": 161
+    },
+    {
+     "word": "it.",
+     "local_frame": 167
+    },
+    {
+     "word": "That",
+     "local_frame": 183
+    },
+    {
+     "word": "is",
+     "local_frame": 191
+    },
+    {
+     "word": "reinforced",
+     "local_frame": 197
+    },
+    {
+     "word": "concrete.",
+     "local_frame": 218
+    }
+   ]
+  },
+  {
+   "id": "porous_leak",
+   "label": [
+    "E05-porous_leak"
+   ],
+   "built": false,
+   "global_frames": [
+    795,
+    984
+   ],
+   "frames": 189,
+   "lighting": "daylight",
+   "narration": "Strong enough for your yard, except bare concrete is still a sponge. Your water slowly leaks away.",
+   "sound_attacks_local_frame": {
+    "pore_drip": 31,
+    "ducky_sad_squeak": 141
+   },
+   "silence_local": null,
+   "word_starts_local_frame": [
+    {
+     "word": "Strong",
+     "local_frame": 2
+    },
+    {
+     "word": "enough",
+     "local_frame": 14
+    },
+    {
+     "word": "for",
+     "local_frame": 22
+    },
+    {
+     "word": "your",
+     "local_frame": 26
+    },
+    {
+     "word": "yard,",
+     "local_frame": 30
+    },
+    {
+     "word": "except",
+     "local_frame": 42
+    },
+    {
+     "word": "bare",
+     "local_frame": 52
+    },
+    {
+     "word": "concrete",
+     "local_frame": 59
+    },
+    {
+     "word": "is",
+     "local_frame": 77
+    },
+    {
+     "word": "still",
+     "local_frame": 81
+    },
+    {
+     "word": "a",
+     "local_frame": 88
+    },
+    {
+     "word": "sponge.",
+     "local_frame": 91
+    },
+    {
+     "word": "Your",
+     "local_frame": 119
+    },
+    {
+     "word": "water",
+     "local_frame": 125
+    },
+    {
+     "word": "slowly",
+     "local_frame": 134
+    },
+    {
+     "word": "leaks",
+     "local_frame": 147
+    },
+    {
+     "word": "away.",
+     "local_frame": 156
+    }
+   ]
+  },
+  {
+   "id": "plaster_tile",
+   "label": [
+    "E06-plaster_tile"
+   ],
+   "built": false,
+   "global_frames": [
+    984,
+    1192
+   ],
+   "frames": 208,
+   "lighting": "daylight",
+   "narration": "So you trowel on waterproof plaster, ring the waterline with glossy tile, and cap the rim with stone coping.",
+   "sound_attacks_local_frame": {
+    "trowel_swish": 6,
+    "tile_pop_seq": 69,
+    "coping_thud_seq": 131,
+    "seal_chime_880": 193
+   },
+   "silence_local": null,
+   "word_starts_local_frame": [
+    {
+     "word": "So",
+     "local_frame": 2
+    },
+    {
+     "word": "you",
+     "local_frame": 9
+    },
+    {
+     "word": "trowel",
+     "local_frame": 13
+    },
+    {
+     "word": "on",
+     "local_frame": 27
+    },
+    {
+     "word": "waterproof",
+     "local_frame": 33
+    },
+    {
+     "word": "plaster,",
+     "local_frame": 49
+    },
+    {
+     "word": "ring",
+     "local_frame": 71
+    },
+    {
+     "word": "the",
+     "local_frame": 78
+    },
+    {
+     "word": "waterline",
+     "local_frame": 81
+    },
+    {
+     "word": "with",
+     "local_frame": 98
+    },
+    {
+     "word": "glossy",
+     "local_frame": 103
+    },
+    {
+     "word": "tile,",
+     "local_frame": 116
+    },
+    {
+     "word": "and",
+     "local_frame": 131
+    },
+    {
+     "word": "cap",
+     "local_frame": 136
+    },
+    {
+     "word": "the",
+     "local_frame": 144
+    },
+    {
+     "word": "rim",
+     "local_frame": 148
+    },
+    {
+     "word": "with",
+     "local_frame": 157
+    },
+    {
+     "word": "stone",
+     "local_frame": 163
+    },
+    {
+     "word": "coping.",
+     "local_frame": 173
+    }
+   ]
+  },
+  {
+   "id": "green_swamp",
+   "label": [
+    "E07-green_swamp"
+   ],
+   "built": false,
+   "global_frames": [
+    1192,
+    1335
+   ],
+   "frames": 143,
+   "lighting": "timelapse",
+   "narration": "Now it holds water. Wait one hot week and still water turns into soup.",
+   "sound_attacks_local_frame": {
+    "sun_sweep_ticks": 36,
+    "swamp_glug": 101
+   },
+   "silence_local": null,
+   "word_starts_local_frame": [
+    {
+     "word": "Now",
+     "local_frame": 2
+    },
+    {
+     "word": "it",
+     "local_frame": 14
+    },
+    {
+     "word": "holds",
+     "local_frame": 17
+    },
+    {
+     "word": "water.",
+     "local_frame": 29
+    },
+    {
+     "word": "Wait",
+     "local_frame": 46
+    },
+    {
+     "word": "one",
+     "local_frame": 54
+    },
+    {
+     "word": "hot",
+     "local_frame": 61
+    },
+    {
+     "word": "week",
+     "local_frame": 70
+    },
+    {
+     "word": "and",
+     "local_frame": 78
+    },
+    {
+     "word": "still",
+     "local_frame": 82
+    },
+    {
+     "word": "water",
+     "local_frame": 90
+    },
+    {
+     "word": "turns",
+     "local_frame": 99
+    },
+    {
+     "word": "into",
+     "local_frame": 108
+    },
+    {
+     "word": "soup.",
+     "local_frame": 116
+    }
+   ]
+  },
+  {
+   "id": "skimmer_filter",
+   "label": [
+    "E08-skimmer_filter"
+   ],
+   "built": false,
+   "global_frames": [
+    1335,
+    1540
+   ],
+   "frames": 205,
+   "lighting": "daylight",
+   "narration": "A real pool never sits still. Skimmers grab leaves, floor drains pull, and a pump filters every drop.",
+   "sound_attacks_local_frame": {
+    "pvc_snap_seq": 6,
+    "skimmer_gulp": 51,
+    "pump_spinup": 96
+   },
+   "silence_local": null,
+   "word_starts_local_frame": [
+    {
+     "word": "A",
+     "local_frame": 2
+    },
+    {
+     "word": "real",
+     "local_frame": 8
+    },
+    {
+     "word": "pool",
+     "local_frame": 17
+    },
+    {
+     "word": "never",
+     "local_frame": 27
+    },
+    {
+     "word": "sits",
+     "local_frame": 36
+    },
+    {
+     "word": "still.",
+     "local_frame": 44
+    },
+    {
+     "word": "Skimmers",
+     "local_frame": 67
+    },
+    {
+     "word": "grab",
+     "local_frame": 79
+    },
+    {
+     "word": "leaves,",
+     "local_frame": 88
+    },
+    {
+     "word": "floor",
+     "local_frame": 103
+    },
+    {
+     "word": "drains",
+     "local_frame": 113
+    },
+    {
+     "word": "pull,",
+     "local_frame": 125
+    },
+    {
+     "word": "and",
+     "local_frame": 137
+    },
+    {
+     "word": "a",
+     "local_frame": 140
+    },
+    {
+     "word": "pump",
+     "local_frame": 143
+    },
+    {
+     "word": "filters",
+     "local_frame": 153
+    },
+    {
+     "word": "every",
+     "local_frame": 166
+    },
+    {
+     "word": "drop.",
+     "local_frame": 175
+    }
+   ]
+  },
+  {
+   "id": "return_jets",
+   "label": [
+    "E09-return_jets"
+   ],
+   "built": false,
+   "global_frames": [
+    1540,
+    1625
+   ],
+   "frames": 85,
+   "lighting": "daylight",
+   "narration": "Then return jets spin clean water right back in.",
+   "sound_attacks_local_frame": {
+    "jet_clean_chime": 21
+   },
+   "silence_local": null,
+   "word_starts_local_frame": [
+    {
+     "word": "Then",
+     "local_frame": 2
+    },
+    {
+     "word": "return",
+     "local_frame": 7
+    },
+    {
+     "word": "jets",
+     "local_frame": 19
+    },
+    {
+     "word": "spin",
+     "local_frame": 27
+    },
+    {
+     "word": "clean",
+     "local_frame": 37
+    },
+    {
+     "word": "water",
+     "local_frame": 45
+    },
+    {
+     "word": "right",
+     "local_frame": 53
+    },
+    {
+     "word": "back",
+     "local_frame": 59
+    },
+    {
+     "word": "in.",
+     "local_frame": 66
+    }
+   ]
+  },
+  {
+   "id": "storm_drain",
+   "label": [
+    "E10-storm_drain"
+   ],
+   "built": false,
+   "global_frames": [
+    1625,
+    1800
+   ],
+   "frames": 175,
+   "lighting": "storm",
+   "narration": "Everything works until heavy rain soaks the yard and you drain it for repairs.",
+   "sound_attacks_local_frame": {
+    "thunder_rain_flip": 1
+   },
+   "silence_local": null,
+   "word_starts_local_frame": [
+    {
+     "word": "Everything",
+     "local_frame": 2
+    },
+    {
+     "word": "works",
+     "local_frame": 19
+    },
+    {
+     "word": "until",
+     "local_frame": 29
+    },
+    {
+     "word": "heavy",
+     "local_frame": 37
+    },
+    {
+     "word": "rain",
+     "local_frame": 46
+    },
+    {
+     "word": "soaks",
+     "local_frame": 57
+    },
+    {
+     "word": "the",
+     "local_frame": 67
+    },
+    {
+     "word": "yard",
+     "local_frame": 70
+    },
+    {
+     "word": "and",
+     "local_frame": 86
+    },
+    {
+     "word": "you",
+     "local_frame": 89
+    },
+    {
+     "word": "drain",
+     "local_frame": 93
+    },
+    {
+     "word": "it",
+     "local_frame": 103
+    },
+    {
+     "word": "for",
+     "local_frame": 107
+    },
+    {
+     "word": "repairs.",
+     "local_frame": 111
+    }
+   ]
+  },
+  {
+   "id": "buoyancy_boss",
+   "label": [
+    "E11-buoyancy_boss"
+   ],
+   "built": false,
+   "global_frames": [
+    1800,
+    2085
+   ],
+   "frames": 285,
+   "lighting": "storm",
+   "narration": "An empty shell is a giant boat. Rising groundwater pushes up harder than the shell weighs, popping the whole pool up from its hole.",
+   "sound_attacks_local_frame": {
+    "pool_popout_heave": 148,
+    "ducky_launch_squeak": 204
+   },
+   "silence_local": [
+    121,
+    148
+   ],
+   "word_starts_local_frame": [
+    {
+     "word": "An",
+     "local_frame": 2
+    },
+    {
+     "word": "empty",
+     "local_frame": 10
+    },
+    {
+     "word": "shell",
+     "local_frame": 23
+    },
+    {
+     "word": "is",
+     "local_frame": 35
+    },
+    {
+     "word": "a",
+     "local_frame": 38
+    },
+    {
+     "word": "giant",
+     "local_frame": 42
+    },
+    {
+     "word": "boat.",
+     "local_frame": 56
+    },
+    {
+     "word": "Rising",
+     "local_frame": 80
+    },
+    {
+     "word": "groundwater",
+     "local_frame": 95
+    },
+    {
+     "word": "pushes",
+     "local_frame": 116
+    },
+    {
+     "word": "up",
+     "local_frame": 126
+    },
+    {
+     "word": "harder",
+     "local_frame": 133
+    },
+    {
+     "word": "than",
+     "local_frame": 144
+    },
+    {
+     "word": "the",
+     "local_frame": 148
+    },
+    {
+     "word": "shell",
+     "local_frame": 152
+    },
+    {
+     "word": "weighs,",
+     "local_frame": 159
+    },
+    {
+     "word": "popping",
+     "local_frame": 176
+    },
+    {
+     "word": "the",
+     "local_frame": 186
+    },
+    {
+     "word": "whole",
+     "local_frame": 189
+    },
+    {
+     "word": "pool",
+     "local_frame": 199
+    },
+    {
+     "word": "up",
+     "local_frame": 208
+    },
+    {
+     "word": "from",
+     "local_frame": 214
+    },
+    {
+     "word": "its",
+     "local_frame": 218
+    },
+    {
+     "word": "hole.",
+     "local_frame": 222
+    }
+   ]
+  },
+  {
+   "id": "hydrostatic_valve",
+   "label": [
+    "00-Floor",
+    "01-Valve"
+   ],
+   "built": true,
+   "global_frames": [
+    2085,
+    2355
+   ],
+   "frames": 270,
+   "lighting": "sump_dark",
+   "narration": "Under the floor sits a gravel bed and a hydrostatic valve. When pressure spikes, it clicks open, balances the water, and pins the shell.",
+   "sound_attacks_local_frame": {
+    "brass_valve_click": 151,
+    "equalize_water_rush": 155,
+    "balance_chime": 216
+   },
+   "silence_local": [
+    141,
+    163
+   ],
+   "word_starts_local_frame": [
+    {
+     "word": "Under",
+     "local_frame": 2
+    },
+    {
+     "word": "the",
+     "local_frame": 11
+    },
+    {
+     "word": "floor",
+     "local_frame": 14
+    },
+    {
+     "word": "sits",
+     "local_frame": 25
+    },
+    {
+     "word": "a",
+     "local_frame": 31
+    },
+    {
+     "word": "gravel",
+     "local_frame": 33
+    },
+    {
+     "word": "bed",
+     "local_frame": 46
+    },
+    {
+     "word": "and",
+     "local_frame": 58
+    },
+    {
+     "word": "a",
+     "local_frame": 61
+    },
+    {
+     "word": "hydrostatic",
+     "local_frame": 65
+    },
+    {
+     "word": "valve.",
+     "local_frame": 87
+    },
+    {
+     "word": "When",
+     "local_frame": 113
+    },
+    {
+     "word": "pressure",
+     "local_frame": 117
+    },
+    {
+     "word": "spikes,",
+     "local_frame": 129
+    },
+    {
+     "word": "it",
+     "local_frame": 146
+    },
+    {
+     "word": "clicks",
+     "local_frame": 149
+    },
+    {
+     "word": "open,",
+     "local_frame": 158
+    },
+    {
+     "word": "balances",
+     "local_frame": 173
+    },
+    {
+     "word": "the",
+     "local_frame": 191
+    },
+    {
+     "word": "water,",
+     "local_frame": 195
+    },
+    {
+     "word": "and",
+     "local_frame": 208
+    },
+    {
+     "word": "pins",
+     "local_frame": 212
+    },
+    {
+     "word": "the",
+     "local_frame": 222
+    },
+    {
+     "word": "shell.",
+     "local_frame": 227
+    }
+   ]
+  },
+  {
+   "id": "night_rhyme",
+   "label": [
+    "02-Night"
+   ],
+   "built": true,
+   "global_frames": [
+    2355,
+    2505
+   ],
+   "frames": 150,
+   "lighting": "night",
+   "narration": "Once it is full, that quiet blue glow on a summer night is really a waterproof, steel braced,",
+   "sound_attacks_local_frame": {
+    "led_relay_click": 6,
+    "night_water_hum": 9
+   },
+   "silence_local": null,
+   "word_starts_local_frame": [
+    {
+     "word": "Once",
+     "local_frame": 2
+    },
+    {
+     "word": "it",
+     "local_frame": 11
+    },
+    {
+     "word": "is",
+     "local_frame": 14
+    },
+    {
+     "word": "full,",
+     "local_frame": 20
+    },
+    {
+     "word": "that",
+     "local_frame": 32
+    },
+    {
+     "word": "quiet",
+     "local_frame": 37
+    },
+    {
+     "word": "blue",
+     "local_frame": 48
+    },
+    {
+     "word": "glow",
+     "local_frame": 57
+    },
+    {
+     "word": "on",
+     "local_frame": 68
+    },
+    {
+     "word": "a",
+     "local_frame": 72
+    },
+    {
+     "word": "summer",
+     "local_frame": 74
+    },
+    {
+     "word": "night",
+     "local_frame": 83
+    },
+    {
+     "word": "is",
+     "local_frame": 91
+    },
+    {
+     "word": "really",
+     "local_frame": 96
+    },
+    {
+     "word": "a",
+     "local_frame": 105
+    },
+    {
+     "word": "waterproof,",
+     "local_frame": 109
+    },
+    {
+     "word": "steel",
+     "local_frame": 134
+    },
+    {
+     "word": "braced,",
+     "local_frame": 146
+    }
+   ]
+  },
+  {
+   "id": "wide_reveal",
+   "label": [
+    "03-Reveal"
+   ],
+   "built": true,
+   "global_frames": [
+    2505,
+    2655
+   ],
+   "frames": 150,
+   "lighting": "golden",
+   "narration": "self balancing concrete boat.",
+   "sound_attacks_local_frame": {
+    "final_chime_880": 76
+   },
+   "silence_local": null,
+   "word_starts_local_frame": [
+    {
+     "word": "self",
+     "local_frame": 15
+    },
+    {
+     "word": "balancing",
+     "local_frame": 24
+    },
+    {
+     "word": "concrete",
+     "local_frame": 42
+    },
+    {
+     "word": "boat.",
+     "local_frame": 57
+    }
+   ]
+  }
+ ]
+}

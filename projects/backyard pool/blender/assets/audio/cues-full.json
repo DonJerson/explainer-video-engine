@@ -1,0 +1,683 @@
+[
+ {
+  "text": "If you dig",
+  "starts": [
+   0.035,
+   0.218,
+   0.343
+  ],
+  "end": 0.518
+ },
+ {
+  "text": "a backyard hole",
+  "starts": [
+   0.518,
+   0.593,
+   1.018
+  ],
+  "end": 1.393
+ },
+ {
+  "text": "and drop in",
+  "starts": [
+   1.393,
+   1.543,
+   1.893
+  ],
+  "end": 1.968
+ },
+ {
+  "text": "a garden hose,",
+  "starts": [
+   1.968,
+   2.043,
+   2.443
+  ],
+  "end": 2.983
+ },
+ {
+  "text": "you already have",
+  "starts": [
+   2.983,
+   3.133,
+   3.483
+  ],
+  "end": 3.658
+ },
+ {
+  "text": "a swimming pool.",
+  "starts": [
+   3.658,
+   3.783,
+   4.158
+  ],
+  "end": 4.861
+ },
+ {
+  "text": "For about",
+  "starts": [
+   6.035,
+   6.193
+  ],
+  "end": 6.443
+ },
+ {
+  "text": "ten seconds.",
+  "starts": [
+   6.443,
+   6.718
+  ],
+  "end": 7.558
+ },
+ {
+  "text": "Wet dirt gets heavy",
+  "starts": [
+   7.558,
+   7.758,
+   8.008,
+   8.258
+  ],
+  "end": 8.583
+ },
+ {
+  "text": "and caves straight in.",
+  "starts": [
+   8.583,
+   8.708,
+   9.083,
+   9.383
+  ],
+  "end": 9.954
+ },
+ {
+  "text": "So you pour",
+  "starts": [
+   11.535,
+   11.789,
+   11.914
+  ],
+  "end": 12.214
+ },
+ {
+  "text": "concrete walls",
+  "starts": [
+   12.214,
+   12.764
+  ],
+  "end": 13.164
+ },
+ {
+  "text": "to hold the dirt.",
+  "starts": [
+   13.164,
+   13.289,
+   13.539,
+   13.639
+  ],
+  "end": 14.474
+ },
+ {
+  "text": "Except shifting earth",
+  "starts": [
+   14.474,
+   14.899,
+   15.274
+  ],
+  "end": 15.524
+ },
+ {
+  "text": "pulls concrete apart",
+  "starts": [
+   15.524,
+   15.899,
+   16.324
+  ],
+  "end": 16.799
+ },
+ {
+  "text": "and snaps it.",
+  "starts": [
+   16.799,
+   16.949,
+   17.374
+  ],
+  "end": 17.953
+ },
+ {
+  "text": "Steel handles pulling",
+  "starts": [
+   18.035,
+   18.468,
+   18.918
+  ],
+  "end": 19.268
+ },
+ {
+  "text": "better than stone.",
+  "starts": [
+   19.268,
+   19.568,
+   19.768
+  ],
+  "end": 20.368
+ },
+ {
+  "text": "So you tie",
+  "starts": [
+   20.368,
+   20.493,
+   20.618
+  ],
+  "end": 20.893
+ },
+ {
+  "text": "a steel cage,",
+  "starts": [
+   20.893,
+   21.018,
+   21.368
+  ],
+  "end": 21.818
+ },
+ {
+  "text": "then blast concrete",
+  "starts": [
+   21.818,
+   22.043,
+   22.468
+  ],
+  "end": 23.018
+ },
+ {
+  "text": "right through it.",
+  "starts": [
+   23.018,
+   23.318,
+   23.543
+  ],
+  "end": 24.068
+ },
+ {
+  "text": "That is",
+  "starts": [
+   24.068,
+   24.343
+  ],
+  "end": 24.518
+ },
+ {
+  "text": "reinforced concrete.",
+  "starts": [
+   24.518,
+   25.218
+  ],
+  "end": 26.406
+ },
+ {
+  "text": "Strong enough",
+  "starts": [
+   26.535,
+   26.939
+  ],
+  "end": 27.214
+ },
+ {
+  "text": "for your yard,",
+  "starts": [
+   27.214,
+   27.339,
+   27.464
+  ],
+  "end": 27.864
+ },
+ {
+  "text": "except bare concrete",
+  "starts": [
+   27.864,
+   28.214,
+   28.439
+  ],
+  "end": 29.039
+ },
+ {
+  "text": "is still a sponge.",
+  "starts": [
+   29.039,
+   29.164,
+   29.414,
+   29.514
+  ],
+  "end": 30.419
+ },
+ {
+  "text": "Your water",
+  "starts": [
+   30.419,
+   30.619
+  ],
+  "end": 30.944
+ },
+ {
+  "text": "slowly leaks away.",
+  "starts": [
+   30.944,
+   31.369,
+   31.669
+  ],
+  "end": 32.645
+ },
+ {
+  "text": "So you trowel on",
+  "starts": [
+   32.835,
+   33.064,
+   33.214,
+   33.664
+  ],
+  "end": 33.864
+ },
+ {
+  "text": "waterproof plaster,",
+  "starts": [
+   33.864,
+   34.389
+  ],
+  "end": 35.139
+ },
+ {
+  "text": "ring the waterline",
+  "starts": [
+   35.139,
+   35.364,
+   35.464
+  ],
+  "end": 36.039
+ },
+ {
+  "text": "with glossy tile,",
+  "starts": [
+   36.039,
+   36.214,
+   36.639
+  ],
+  "end": 37.139
+ },
+ {
+  "text": "and cap the rim",
+  "starts": [
+   37.139,
+   37.289,
+   37.564,
+   37.714
+  ],
+  "end": 38.014
+ },
+ {
+  "text": "with stone coping.",
+  "starts": [
+   38.014,
+   38.189,
+   38.539
+  ],
+  "end": 39.62
+ },
+ {
+  "text": "Now it holds water.",
+  "starts": [
+   39.768,
+   40.176,
+   40.276,
+   40.651
+  ],
+  "end": 41.226
+ },
+ {
+  "text": "Wait one hot week",
+  "starts": [
+   41.226,
+   41.501,
+   41.726,
+   42.026
+  ],
+  "end": 42.301
+ },
+ {
+  "text": "and still water",
+  "starts": [
+   42.301,
+   42.426,
+   42.701
+  ],
+  "end": 43.001
+ },
+ {
+  "text": "turns into soup.",
+  "starts": [
+   43.001,
+   43.301,
+   43.576
+  ],
+  "end": 44.246
+ },
+ {
+  "text": "A real pool",
+  "starts": [
+   44.535,
+   44.743,
+   45.043
+  ],
+  "end": 45.368
+ },
+ {
+  "text": "never sits still.",
+  "starts": [
+   45.368,
+   45.668,
+   45.943
+  ],
+  "end": 46.688
+ },
+ {
+  "text": "Skimmers grab leaves,",
+  "starts": [
+   46.688,
+   47.088,
+   47.413
+  ],
+  "end": 47.913
+ },
+ {
+  "text": "floor drains pull,",
+  "starts": [
+   47.913,
+   48.238,
+   48.638
+  ],
+  "end": 49.038
+ },
+ {
+  "text": "and a pump filters",
+  "starts": [
+   49.038,
+   49.138,
+   49.238,
+   49.563
+  ],
+  "end": 50.013
+ },
+ {
+  "text": "every drop.",
+  "starts": [
+   50.013,
+   50.313
+  ],
+  "end": 51.183
+ },
+ {
+  "text": "Then return jets",
+  "starts": [
+   51.368,
+   51.526,
+   51.926
+  ],
+  "end": 52.201
+ },
+ {
+  "text": "spin clean water",
+  "starts": [
+   52.201,
+   52.526,
+   52.801
+  ],
+  "end": 53.076
+ },
+ {
+  "text": "right back in.",
+  "starts": [
+   53.076,
+   53.251,
+   53.501
+  ],
+  "end": 54.062
+ },
+ {
+  "text": "Everything works",
+  "starts": [
+   54.202,
+   54.76
+  ],
+  "end": 55.085
+ },
+ {
+  "text": "until heavy rain",
+  "starts": [
+   55.085,
+   55.36,
+   55.66
+  ],
+  "end": 56.035
+ },
+ {
+  "text": "soaks the yard",
+  "starts": [
+   56.035,
+   56.36,
+   56.46
+  ],
+  "end": 57.01
+ },
+ {
+  "text": "and you drain it",
+  "starts": [
+   57.01,
+   57.11,
+   57.235,
+   57.56
+  ],
+  "end": 57.685
+ },
+ {
+  "text": "for repairs.",
+  "starts": [
+   57.685,
+   57.835
+  ],
+  "end": 58.766
+ },
+ {
+  "text": "An empty shell",
+  "starts": [
+   60.035,
+   60.293,
+   60.718
+  ],
+  "end": 61.118
+ },
+ {
+  "text": "is a giant boat.",
+  "starts": [
+   61.118,
+   61.243,
+   61.368,
+   61.818
+  ],
+  "end": 62.643
+ },
+ {
+  "text": "Rising groundwater",
+  "starts": [
+   62.643,
+   63.143
+  ],
+  "end": 63.843
+ },
+ {
+  "text": "pushes up harder",
+  "starts": [
+   63.843,
+   64.168,
+   64.393
+  ],
+  "end": 64.768
+ },
+ {
+  "text": "than the shell weighs,",
+  "starts": [
+   64.768,
+   64.893,
+   65.018,
+   65.268
+  ],
+  "end": 65.828
+ },
+ {
+  "text": "popping the whole pool",
+  "starts": [
+   65.828,
+   66.178,
+   66.278,
+   66.603
+  ],
+  "end": 66.903
+ },
+ {
+  "text": "up from its hole.",
+  "starts": [
+   66.903,
+   67.103,
+   67.228,
+   67.378
+  ],
+  "end": 68.33
+ },
+ {
+  "text": "Under the floor",
+  "starts": [
+   69.535,
+   69.818,
+   69.943
+  ],
+  "end": 70.293
+ },
+ {
+  "text": "sits a gravel bed",
+  "starts": [
+   70.293,
+   70.493,
+   70.568,
+   70.993
+  ],
+  "end": 71.393
+ },
+ {
+  "text": "and a hydrostatic valve.",
+  "starts": [
+   71.393,
+   71.493,
+   71.618,
+   72.368
+  ],
+  "end": 73.218
+ },
+ {
+  "text": "When pressure spikes,",
+  "starts": [
+   73.218,
+   73.368,
+   73.768
+  ],
+  "end": 74.318
+ },
+ {
+  "text": "it clicks open,",
+  "starts": [
+   74.318,
+   74.443,
+   74.743
+  ],
+  "end": 75.243
+ },
+ {
+  "text": "balances the water,",
+  "starts": [
+   75.243,
+   75.843,
+   75.968
+  ],
+  "end": 76.393
+ },
+ {
+  "text": "and pins the shell.",
+  "starts": [
+   76.393,
+   76.543,
+   76.868,
+   77.018
+  ],
+  "end": 77.962
+ },
+ {
+  "text": "Once it is full,",
+  "starts": [
+   78.535,
+   78.818,
+   78.918,
+   79.118
+  ],
+  "end": 79.533
+ },
+ {
+  "text": "that quiet blue glow",
+  "starts": [
+   79.533,
+   79.708,
+   80.083,
+   80.358
+  ],
+  "end": 80.733
+ },
+ {
+  "text": "on a summer night",
+  "starts": [
+   80.733,
+   80.858,
+   80.933,
+   81.233
+  ],
+  "end": 81.508
+ },
+ {
+  "text": "is really a waterproof,",
+  "starts": [
+   81.508,
+   81.683,
+   81.983,
+   82.108
+  ],
+  "end": 82.943
+ },
+ {
+  "text": "steel braced,",
+  "starts": [
+   82.943,
+   83.318
+  ],
+  "end": 83.983
+ },
+ {
+  "text": "self balancing",
+  "starts": [
+   83.983,
+   84.283
+  ],
+  "end": 84.858
+ },
+ {
+  "text": "concrete boat.",
+  "starts": [
+   84.858,
+   85.358
+  ],
+  "end": 86.362
+ }
+]

@@ -12,3 +12,4 @@ output/*
 *.key
 __pycache__/
 .venv/
+projects/*/output/
