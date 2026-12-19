@@ -1,6 +1,7 @@
 import { chromium } from 'playwright-core'
 import { createServer } from 'vite'
 import { mkdirSync, existsSync, writeFileSync } from 'node:fs'
+import { film } from './film.mjs'
 const {
   WIDTH = '540',
   SAMPLES = '1',
@@ -23,7 +24,7 @@ try {
   p.on('console', (m) => {
     if (['warning', 'error'].includes(m.type())) console.log(m.text().slice(0, 350))
   })
-  await p.goto(server.resolvedUrls.local[0] + (process.env.BEND ? 'bend.html' : '') + '?width=' + WIDTH)
+  await p.goto(server.resolvedUrls.local[0] + film.page + '?width=' + WIDTH)
   await p.waitForFunction(() => window.demo != null, null, { timeout: 35000 })
   const info = await p.evaluate(() => ({
     gpu: window.demo.gpu,

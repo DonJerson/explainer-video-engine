@@ -9,6 +9,7 @@ interface Film<State> {
   renderAt: (seconds: number) => State
   labels: (state: State) => void
   soundtrack: string
+  fonts?: string[]
   stats?: Record<string, number>
 }
 // A frame can be rendered in isolation. Subframes never mix two camera cuts.
@@ -29,10 +30,8 @@ export async function mountPlayer<State>(film: Film<State>) {
     context.globalAlpha = 1
     if (annotated) labels(state!)
   }
-  await Promise.all([
-    document.fonts.load('800 120px "Barlow Condensed"'),
-    document.fonts.load('500 36px "IBM Plex Mono"'),
-  ])
+  const fonts = film.fonts ?? ['800 120px "Barlow Condensed"', '500 36px "IBM Plex Mono"']
+  await Promise.all(fonts.map((font) => document.fonts.load(font)))
   const gl = renderer.getContext(),
     debug = gl.getExtension('WEBGL_debug_renderer_info')
   const gpu = debug ? gl.getParameter(debug.UNMASKED_RENDERER_WEBGL) : 'unknown'
@@ -49,7 +48,9 @@ export async function mountPlayer<State>(film: Film<State>) {
   }
   let request = 0,
     playing = false,
-    start = 0
+    silent = false,
+    lastTime = 0,
+    lastTick = 0
   function pause() {
     playing = false
     cancelAnimationFrame(request)
@@ -58,10 +59,22 @@ export async function mountPlayer<State>(film: Film<State>) {
   }
   function tick() {
     if (!playing) return
-    // Some headless browsers expose an audio track but no advancing audio clock.
-    const wall = (performance.now() - start) / 1000
-    const t = Math.abs(audio.currentTime - wall) < 0.16 ? audio.currentTime : wall
-    if (wall >= duration + 0.16 || t >= duration) {
+    // The audio clock can start several frames after a click. Following it
+    // through startup, seeking and buffering keeps the words on their beats.
+    const now = performance.now()
+    if (!silent && audio.currentTime !== lastTime) {
+      lastTime = audio.currentTime
+      lastTick = now
+    }
+    if (!silent && (audio.error || now - lastTick > 2000)) {
+      // A headless browser can have an audio track with no working clock.
+      silent = true
+      audio.pause()
+      lastTick = now
+      console.warn('Audio unavailable. Playing silently.')
+    }
+    const t = lastTime + (silent ? (now - lastTick) / 1000 : 0)
+    if (t >= duration) {
       pause()
       seek(last)
       return
@@ -70,16 +83,22 @@ export async function mountPlayer<State>(film: Film<State>) {
     if (id !== +range.value) seek(id)
     request = requestAnimationFrame(tick)
   }
-  play.onclick = async () => {
+  play.onclick = () => {
     if (playing) {
       pause()
       return
     }
-    audio.currentTime = +range.value >= last ? 0 : +range.value / fps
-    start = performance.now() - 1000 * audio.currentTime
+    lastTime = +range.value >= last ? 0 : +range.value / fps
+    audio.currentTime = lastTime
+    lastTick = performance.now()
+    silent = false
     playing = true
-    void audio.play().catch(() => {
-      if (playing) console.warn('Audio unavailable. Playing silently.')
+    void audio.play().catch((error) => {
+      if (playing && error.name !== 'AbortError') {
+        silent = true
+        lastTick = performance.now()
+        console.warn('Audio unavailable. Playing silently.')
+      }
     })
     play.textContent = 'Pause'
     tick()

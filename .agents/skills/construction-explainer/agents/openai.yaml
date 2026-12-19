@@ -1,0 +1,4 @@
+interface:
+  display_name: "Construction Explainer"
+  short_description: "Plan, animate, and review Blender construction explainers"
+  default_prompt: "Use $construction-explainer to plan a construction episode with clear engineering decisions and continuous animation."

@@ -1,0 +1,31 @@
+{
+  "fps": 30,
+  "frames": 930,
+  "shots": {
+    "approach": 0,
+    "locked": 45,
+    "paths": 120,
+    "revolve": 207,
+    "cup": 322,
+    "rim": 375,
+    "profile": 501,
+    "taper": 556,
+    "shift": 606,
+    "outer": 653,
+    "inner": 726,
+    "proof": 807,
+    "depart": 861
+  },
+  "narration": {
+    "approach": "How does a train | take a curve | if both wheels | are locked | to the same axle?",
+    "paths": "Look at the rails. | The outside rail | is longer.",
+    "revolve": "So with every turn, | the outside wheel | has to cover | more ground.",
+    "cup": "Try rolling | a paper cup.",
+    "rim": "The wide rim | travels farther | than the narrow base, | so the cup turns.",
+    "profile": "Look closely | at this train wheel.",
+    "taper": "The tread has | a slight slope.",
+    "shift": "As the axle | shifts outward, | the outside wheel | rolls on | a bigger circle, | and the inside wheel, | a smaller one.",
+    "proof": "One turn. | Two distances.",
+    "depart": "And the train | follows the curve."
+  }
+}
