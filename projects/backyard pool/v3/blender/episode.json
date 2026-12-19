@@ -1,0 +1,272 @@
+{
+ "title": "Concrete Boat V3",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "shots": [
+  {
+   "id": "hook",
+   "label": [
+    "hook"
+   ],
+   "frames": 198,
+   "global_frames": [
+    0,
+    198
+   ]
+  },
+  {
+   "id": "mud",
+   "label": [
+    "mud"
+   ],
+   "frames": 171,
+   "global_frames": [
+    198,
+    369
+   ]
+  },
+  {
+   "id": "tarp",
+   "label": [
+    "tarp"
+   ],
+   "frames": 212,
+   "global_frames": [
+    369,
+    581
+   ]
+  },
+  {
+   "id": "wood",
+   "label": [
+    "wood"
+   ],
+   "frames": 226,
+   "global_frames": [
+    581,
+    807
+   ]
+  },
+  {
+   "id": "crack",
+   "label": [
+    "crack"
+   ],
+   "frames": 227,
+   "global_frames": [
+    807,
+    1034
+   ]
+  },
+  {
+   "id": "gravel",
+   "label": [
+    "gravel"
+   ],
+   "frames": 246,
+   "global_frames": [
+    1034,
+    1280
+   ]
+  },
+  {
+   "id": "bars",
+   "label": [
+    "bars"
+   ],
+   "frames": 245,
+   "global_frames": [
+    1280,
+    1525
+   ]
+  },
+  {
+   "id": "rust",
+   "label": [
+    "rust"
+   ],
+   "frames": 229,
+   "global_frames": [
+    1525,
+    1754
+   ]
+  },
+  {
+   "id": "cage",
+   "label": [
+    "cage"
+   ],
+   "frames": 239,
+   "global_frames": [
+    1754,
+    1993
+   ]
+  },
+  {
+   "id": "bake",
+   "label": [
+    "bake"
+   ],
+   "frames": 215,
+   "global_frames": [
+    1993,
+    2208
+   ]
+  },
+  {
+   "id": "cure",
+   "label": [
+    "cure"
+   ],
+   "frames": 201,
+   "global_frames": [
+    2208,
+    2409
+   ]
+  },
+  {
+   "id": "sponge",
+   "label": [
+    "sponge"
+   ],
+   "frames": 201,
+   "global_frames": [
+    2409,
+    2610
+   ]
+  },
+  {
+   "id": "paint",
+   "label": [
+    "paint"
+   ],
+   "frames": 205,
+   "global_frames": [
+    2610,
+    2815
+   ]
+  },
+  {
+   "id": "plaster",
+   "label": [
+    "plaster"
+   ],
+   "frames": 257,
+   "global_frames": [
+    2815,
+    3072
+   ]
+  },
+  {
+   "id": "soup",
+   "label": [
+    "soup"
+   ],
+   "frames": 175,
+   "global_frames": [
+    3072,
+    3247
+   ]
+  },
+  {
+   "id": "chlorine",
+   "label": [
+    "chlorine"
+   ],
+   "frames": 223,
+   "global_frames": [
+    3247,
+    3470
+   ]
+  },
+  {
+   "id": "circulate",
+   "label": [
+    "circulate"
+   ],
+   "frames": 398,
+   "global_frames": [
+    3470,
+    3868
+   ]
+  },
+  {
+   "id": "storm",
+   "label": [
+    "storm"
+   ],
+   "frames": 232,
+   "global_frames": [
+    3868,
+    4100
+   ]
+  },
+  {
+   "id": "boat",
+   "label": [
+    "boat"
+   ],
+   "frames": 208,
+   "global_frames": [
+    4100,
+    4308
+   ]
+  },
+  {
+   "id": "pop",
+   "label": [
+    "pop"
+   ],
+   "frames": 169,
+   "global_frames": [
+    4308,
+    4477
+   ]
+  },
+  {
+   "id": "rewind",
+   "label": [
+    "rewind"
+   ],
+   "frames": 85,
+   "global_frames": [
+    4477,
+    4562
+   ]
+  },
+  {
+   "id": "valve",
+   "label": [
+    "valve"
+   ],
+   "frames": 244,
+   "global_frames": [
+    4562,
+    4806
+   ]
+  },
+  {
+   "id": "save",
+   "label": [
+    "save"
+   ],
+   "frames": 232,
+   "global_frames": [
+    4806,
+    5038
+   ]
+  },
+  {
+   "id": "night",
+   "label": [
+    "night"
+   ],
+   "frames": 344,
+   "global_frames": [
+    5038,
+    5382
+   ]
+  }
+ ]
+}
